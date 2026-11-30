@@ -2,84 +2,124 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "the-verge-53dfa59d77eb",
-      "title": "Almost every great Black Friday deal is still available",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
-      "publishedAt": "2026-11-29T00:29:18.000Z",
+      "id": "amanz-96ef0fce7993",
+      "title": "Telegram Keluarkan Amaran Sekuriti Untuk Pengguna iPhone Menggunakan Versi iOS Lama",
+      "url": "https://cms.amanz.my/2026590358/#utm_source=rss&utm_medium=rss&utm_campaign=telegram-keluarkan-amaran-sekuriti-untuk-pengguna-iphone-menggunakan-versi-ios-lama",
+      "summary": "Telegram, platform permesejan popular kini telah mengeluarkan amaran sekuriti untuk para pengguna iPhone yang menjalankan sistem operasi iOS versi lama. Melalui amaran yang dikeluarkan, Telegram meminta pengguna iPhone mengemaskini kepada versi iOS yang terbaru. Telegram mengeluarkan amaran ini, menyatakan mereka mendapati sejumlah besar peranti iPhone menjadi sasaran penggodam secara besar-besaran. Pavel Durov, CEO…",
+      "publishedAt": "2026-11-30T03:46:46.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2022/05/Telegram-Messenger-805x553.jpeg"
+    },
+    {
+      "id": "amanz-5e544bec49b7",
+      "title": "Kerajaan Sedang Teroka Dua Model Pelesenan Untuk Platform Edagang",
+      "url": "https://cms.amanz.my/2026590355/#utm_source=rss&utm_medium=rss&utm_campaign=kerajaan-sedang-teroka-bentuk-dua-model-pelesenan-untuk-platform-edagang",
+      "summary": "Menteri Komunikasi kini menyatakan kerajaan sedang meneroka dua model pelesenan untuk platform edagang, sebelum mengimplementasikannya di Malaysia. Sebelum ini, kerajaan telah menyatakan akan melesenkan platform edagang, sekaligus lebih melindungi pengguna dan juga peniaga tempatan. Dibawah model ini, perkara berkaitan platform dan keselamatan atas-talian akan diuruskan oleh SKMM, sementara perkara berkaitan dengan…",
+      "publishedAt": "2026-11-30T03:39:44.000Z",
+      "source": "Amanz",
+      "category": "Keselamatan Siber",
+      "image": "https://cms.amanz.my/wp-content/uploads/2023/05/Edagang-Niaga-805x453.jpeg"
+    },
+    {
+      "id": "techcrunch-d562d4f2254f",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-f1d35f122b1b",
+      "title": "The best Cyber Monday deals you can already shop",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
+      "publishedAt": "2026-11-29T22:21:43.000Z",
       "source": "The Verge",
       "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "techcrunch-e9aeb9b51e2c",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "publishedAt": "2026-11-28T22:28:01.000Z",
+      "id": "techcrunch-ae1e2b094076",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-verge-59bb668ce0f0",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
-      "publishedAt": "2026-11-28T21:15:00.000Z",
+      "id": "the-verge-512e6210ed67",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-112d25bcea38",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-da90e15f9415",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+      "publishedAt": "2026-11-29T21:01:01.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-08658cab222f",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]",
+      "publishedAt": "2026-11-29T20:30:00.000Z",
       "source": "The Verge",
       "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "techcrunch-61ee60a9181a",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "id": "techcrunch-7a2c40201f8e",
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "publishedAt": "2026-11-29T20:20:12.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-verge-b5847e0c4c28",
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]",
-      "publishedAt": "2026-11-28T20:15:00.000Z",
-      "source": "The Verge",
-      "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "id": "amanz-01c3ebe341e5",
+      "title": "Samsung Dijangka Pertontonkan Robot Berbentuk Manusia Seawal Januari 2027",
+      "url": "https://cms.amanz.my/2026590353/#utm_source=rss&utm_medium=rss&utm_campaign=samsung-dijangka-pertontonkan-robot-berbentuk-manusia-seawal-januari-2027",
+      "summary": "Samsung kini dilaporkan telah pun memperlihatkan robot berbentuk manusia mereka kepada ahli lembaga pengarah, dan menyasarkan untuk mempertontonkan robot berkenaan kepada umum seawal acara CES 2027 yang berlangsung awal Januari kelak. Robot berbentuk manusia berkenaan diperkatakan boleh mengambil barangan, serta mengawalnya menggunakan tangan – sekaligus memberikan idea ia boleh melakukan sejumlah tugasan rumah, ter…",
+      "publishedAt": "2026-11-29T15:24:52.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2024/08/Robot-Cybrog-AI-805x604.jpg"
     },
     {
-      "id": "the-verge-a64ee33b6f6d",
-      "title": "People are pissed about Shrek 5’s new look",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
-      "publishedAt": "2026-11-28T20:04:57.000Z",
-      "source": "The Verge",
+      "id": "soyacincau-2179edbf744b",
+      "title": "Petronas KLIA 2: The first BYD Flash Charging Hub in Malaysia?",
+      "url": "https://soyacincau.com/2026/11/29/petronas-klia-2-the-1st-byd-flash-charging-hub-malaysia/",
+      "summary": "We have spotted six BYD Flash Charging poles being installed at Petronas KLIA 2 in Sepang – potentially making it the very first BYD Flash Charging Hub in Malaysia. The ultra-fast charging technology was officially launched in Malaysia earlier this month alongside the Denza D9 Prestige AWD. Petronas subsidiary Gentari has previously installed 2 Kempower […]",
+      "publishedAt": "2026-11-29T04:32:34.000Z",
+      "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Swiz1XyfhcI-HD.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "techcrunch-c4b167f7f806",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "publishedAt": "2026-11-28T17:46:47.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-cbbf6c49de6b",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-      "publishedAt": "2026-11-28T16:43:39.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
+      "image": "https://soyacincau.com/wp-content/uploads/2026/11/261129-byd-fc-petronas-klia2-01-150x150.jpg"
     },
     {
       "id": "amanz-b565518fbe6e",
@@ -92,16 +132,6 @@
       "image": "https://cms.amanz.my/wp-content/uploads/2026/07/Data-Godam-scaled.jpg"
     },
     {
-      "id": "amanz-db9cdb5c8283",
-      "title": "MySiren Akan Diuji Serentak Di Seluruh Negara Pada Pagi Esok, 29 November – 10.10 Hingga 10.30 Pagi",
-      "url": "https://cms.amanz.my/2026590346/#utm_source=rss&utm_medium=rss&utm_campaign=mysiren-akan-diuji-serentak-di-seluruh-negara-pada-pagi-esok-29-november-10-10-hingga-10-30-pagi",
-      "summary": "Kerajaan kini memaklumkan akan menguji Sistem Amaran Awal Nasional atau turut dikenali dengan nama MySiren secara serentak di seluruh negara pada pagi esok, 29 November 2026.. Ujian ini akan dilakukan antara 10.10 pagi sehingga 10.30 pagi. Melalui ujian ini, ia akan menghantar notifikasi yang akan dipaparkan pada skrin telefon para pengguna. Ia menyokong iPhone 11 […]",
-      "publishedAt": "2026-11-28T08:17:56.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/11/MySiren-1.jpg"
-    },
-    {
       "id": "the-hacker-news-98be6a877e81",
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -110,16 +140,6 @@
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg"
-    },
-    {
-      "id": "amanz-73273f1afd9e",
-      "title": "OpenAI Saman Apple – Menuduh Apple Mencuri Rahsia Dagangan",
-      "url": "https://cms.amanz.my/2026590344/#utm_source=rss&utm_medium=rss&utm_campaign=openai-saman-apple-menuduh-apple-mencuri-rahsia-dagangan",
-      "summary": "OpenAI kini memfailkan saman ke atas Apple, mengatakan syarikat gergasi teknologi berkenaan mencuri rahsia dagangan milik OpenAI, dan pada masa yang sama meminta pembekal untuk kurang bekerjasama dengan pengeluaran peranti OpenAI. OpenAI mengatakan sedang membangunkan peranti AI peribadi, yang mungkin memberikan saingan terhadap peranti Apple. Menurut saman yang difailkan, Apple telah mendapatkan sejumlah informasi…",
-      "publishedAt": "2026-11-28T01:57:47.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2020/07/mahkamah-805x537.jpeg"
     },
     {
       "id": "the-hacker-news-a061202fd8df",
@@ -140,16 +160,6 @@
       "source": "SoyaCincau",
       "category": "Teknologi",
       "image": "https://soyacincau.com/wp-content/uploads/2026/11/li-mega-test-my01-150x150.jpg"
-    },
-    {
-      "id": "amanz-9e22ceb67179",
-      "title": "SAP Dilaporkan Akan Buang Sekitar 10,000 Pekerja – Ingin Transformasi Syarikat Ke Era AI",
-      "url": "https://cms.amanz.my/2026590332/#utm_source=rss&utm_medium=rss&utm_campaign=sap-dilaporkan-akan-buang-sekitar-10000-pekerja-ingin-transformasi-syarikat-ke-era-ai",
-      "summary": "SAP, salah satu syarikat terkemuka dalam penawaran perisian kepada perusahaan, dan kini dilaporkan ingin mengoptimasikan dan mentransformasi syarikat selari dengan perkembangan era AI. Sebagai langkah awal untuk penstrukutran ke arah tersebut, SAP dijangka akan membuang sekitar 10,000 pekerja syarikat tersebut. Ini dijangka memberikan impak kepada 9% pekerja syarikat berkenaan. Pada masa yang sama, ia dikatakan […]",
-      "publishedAt": "2026-11-27T14:17:59.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/11/SAP-Singapura.jpg"
     },
     {
       "id": "the-hacker-news-c60eeeaa334b",
@@ -190,16 +200,6 @@
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivjmF6SycZfBA1Red5jxgerBNr4pe7i8jIwZyZkF20Kxvw__-2oD3cO1hKSCGGQRqncukvouxIx-6KBQdRf5jz9eXb80yFmNyTo2sOsmW2TEXS4irdH7uPvWfZh66zxIa9h0RixfLZtaKO3rSo_riHT9hfbyBGC1m_Y0_FWRu_M0EADEFFZmXFB_NG72Q/s1600/anecdotes.jpg"
-    },
-    {
-      "id": "soyacincau-fc353aaa1d98",
-      "title": "BYD Sealion 8 makes first official appearance in Malaysia: Still wrapped in camouflage",
-      "url": "https://soyacincau.com/2026/11/27/byd-sealion-8-1st-official-appearance-malaysia-camo/",
-      "summary": "Remember the camouflaged BYD Sealion 8 that was spotted testing around Ara Damansara earlier this month? Well, you can now see it up close in person. BYD Malaysia and Sime Motors have brought out the upcoming three-row flagship SUV for its first official Malaysian public appearance—still wearing its camouflage wrap. The preview is taking place […]",
-      "publishedAt": "2026-11-27T09:17:09.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/11/261127-byd-sealion-8-phev-my01-150x150.jpg"
     }
   ]
 }
