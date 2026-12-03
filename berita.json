@@ -2,204 +2,204 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "the-verge-eab46dff19a5",
-      "title": "Twitch’s CEO is stepping down",
-      "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
-      "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, His Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I […]",
-      "publishedAt": "2026-12-02T17:47:21.000Z",
+      "id": "the-verge-b93f9eeb5bbc",
+      "title": "Nine big moments from Jensen Huang’s hearing",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]",
+      "publishedAt": "2026-12-03T21:47:18.000Z",
       "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2295095539.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "category": "Keselamatan Siber",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "the-verge-b594a07a6dff",
-      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
-      "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
-      "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 update, and allows […]",
-      "publishedAt": "2026-12-02T17:42:27.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mastodon-5-update.png?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "techcrunch-11c889721f61",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "publishedAt": "2026-12-02T17:02:00.000Z",
+      "id": "techcrunch-2108053113ff",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "publishedAt": "2026-12-03T21:43:28.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "techcrunch-449cdf3333e3",
-      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
-      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
-      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
-      "publishedAt": "2026-12-02T17:00:02.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-f171c9b3b361",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "publishedAt": "2026-12-02T16:55:23.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-cc755601990b",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "the-verge-8f76750868ed",
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "id": "the-verge-d3f2307ddafc",
+      "title": "Congress to Jensen: Seriously?",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few […]",
+      "publishedAt": "2026-12-03T21:36:56.000Z",
       "source": "The Verge",
       "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "the-verge-06a301303b3f",
-      "title": "The latest iPads deals have erased their price increases",
-      "url": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
-      "summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new eight-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve seen them in months, following Apple’s late June price increases. Amazon […]",
-      "publishedAt": "2026-12-02T15:55:28.000Z",
+      "id": "the-verge-eb42f1de3681",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for the Business […]",
+      "publishedAt": "2026-12-03T21:33:10.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2021278602.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-fbdc7f5c84f2",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping […]",
+      "publishedAt": "2026-12-03T21:28:07.000Z",
       "source": "The Verge",
       "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268386_iPad_Air_M4_AKrales_0020.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24202196/226408_Google_Nest_Wifi_Pro_JTuohy_0001.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "the-hacker-news-9d4e2a296b47",
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
-      "publishedAt": "2026-12-02T15:30:43.000Z",
+      "id": "techcrunch-d2473b0fef1d",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "publishedAt": "2026-12-03T19:59:55.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "techcrunch-6c88cc0705e8",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "publishedAt": "2026-12-03T19:52:11.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "techcrunch-e5de46e58b81",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+      "publishedAt": "2026-12-03T19:10:41.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-hacker-news-5aaea9ffd022",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+      "publishedAt": "2026-12-03T17:43:10.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOuINx8DBAPgljEtajAfTd2sqi4pPs1zNoWjkL8KvUMekZfVPmv7xexDerY8tkjlbjgWg__jCmbKmFa3EIp5_LeZRQaM-g8xYku5SGVlU4HDV9hVxw3oxcD_tBQAZ3B-OiQamyCTygz1w2EH6MG2qobe6hP_Kru6Wbyey6CseYoZd1UGfSE0SJIUljVUE/s1600/android-patch.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg"
     },
     {
-      "id": "the-hacker-news-e889b72ab26e",
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
-      "publishedAt": "2026-12-02T14:57:04.000Z",
+      "id": "the-hacker-news-1d02f67ec82d",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+      "publishedAt": "2026-12-03T17:24:41.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVgFewmIkUcw91U7CoOOvwFsNyWbK51sNGSsXeroJAGOG56CQuC3x2wzM-PVMFmSwQOrL-Cy9aOp-oITblLjWtKnVzW1IPBWDvRy-5eX9k6MsfILIwv6bY0VnJ8As0NdosPa26UWTmmGABpTp8gxlLeJJ2MT3DCoUw76IkVQvo44y-A-1sC4NJ_yyHSPfd/s1600/hpe.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png"
     },
     {
-      "id": "amanz-3d65b6e26a46",
-      "title": "Spotify Wrapped 2026 Kini Boleh Diakses Semua Pengguna",
-      "url": "https://cms.amanz.my/2026590732/#utm_source=rss&utm_medium=rss&utm_campaign=spotify-wrapped-2026-kini-boleh-diakses-semua-pengguna",
-      "summary": "Spotify Wrapped kembali membolehkan pengguna mengimbau semula lagu, artis, album dan genre yang paling kerap didengari sepanjang 2026 di samping melihat bagaimana pilihan mereka berubah sepanjang tahun. Tahun ini, Spotify Wrapped 2026 hadir dengan beberapa ciri baharu yang menjadikan pengalaman tersebut lebih menarik dan peribadi. Antaranya ialah Intro Track yang membawa pengguna kembali kepada lagu […]",
-      "publishedAt": "2026-12-02T14:15:58.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2025/11/Spotify-Logo-805x453.jpg"
-    },
-    {
-      "id": "the-hacker-news-1cb738e46081",
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
-      "publishedAt": "2026-12-02T13:30:23.000Z",
+      "id": "the-hacker-news-1ebd568fd76e",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+      "publishedAt": "2026-12-03T17:04:49.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png"
     },
     {
-      "id": "soyacincau-e3d425830dae",
-      "title": "YouTrip opens early access in Malaysia: Wise card challenger offers multi-currency wallet, free Mastercard and 3% cashback",
-      "url": "https://soyacincau.com/2026/12/02/youtrip-malaysia-multi-currency-card-malaysia-public-beta-early-access/",
-      "summary": "Malaysians looking for an alternative to Wise for their overseas spending now have another option. YouTrip, a multi-currency digital wallet and prepaid Mastercard provider, is now available in Malaysia under its public beta programme. Following its approval from Bank Negara Malaysia (BNM), YouTrip is opening early access to its first 5,000 users in Malaysia. Besides […]",
-      "publishedAt": "2026-12-02T11:39:38.000Z",
+      "id": "amanz-d8b2e6766b87",
+      "title": "Kementerian Komunikasi Akan Rangka Pakej Internet Baharu Untuk Penghantar-Seru",
+      "url": "https://cms.amanz.my/2026590880/#utm_source=rss&utm_medium=rss&utm_campaign=kementerian-komunikasi-akan-rangka-pakej-internet-baharu-untuk-penghantar-seru",
+      "summary": "Menteri Komunikasi, Datuk Seri Fahmi Fadzil kini berkongsi mengatakan kerajaan akan menjemput Persatuan Rakan Grab Malaysia bersama-sama SKMM dalam merangka pakej internet baharu yang dioptimasikan khusus untuk penghantar-seru. Melaluinya, ia dijangka menawarkan pakej yang dioptimasikan berasaskan kepada penggunaan penghantar-seru, pada harga pakej yang lebih baik, sekaligus mengurangkan beban para peserta dalam ind…",
+      "publishedAt": "2026-12-03T15:39:49.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Fahmi-Fadzil-Grab.jpg"
+    },
+    {
+      "id": "soyacincau-fdd72f0115a6",
+      "title": "BlueFit lets you book service and pay for tyres, batteries and engine oil via monthly instalments",
+      "url": "https://soyacincau.com/2026/12/03/bluefit-app-book-car-service-pay-monthly-instalments/",
+      "summary": "Need to replace your car tyres or battery but don’t want to fork out a huge sum upfront? BlueFit is a digital automotive after-sales platform in Malaysia which lets you book workshop services, purchase essential car maintenance products and pay via monthly instalments. By making car maintenance more financially manageable, the aim is to encourage […]",
+      "publishedAt": "2026-12-03T15:06:17.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261202-youtrip-malaysia-open-early-access-01-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261203-bluefit-app-tyres-instaslment-150x150.jpg"
     },
     {
-      "id": "the-hacker-news-504e9a3f9e6c",
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
-      "publishedAt": "2026-12-02T11:30:00.000Z",
+      "id": "the-hacker-news-9065187bebf1",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+      "publishedAt": "2026-12-03T14:13:09.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1iusDuMvh9OPAizLdihsKTcccH2Y1CS59PSoXp33yRV1HclTVq3WCf4QYgYKId7K3lYTTuEY_EkTbcMjSaiy7tpOcx2jeZctwMQUKHUEQnO-lCW8aGJoVlDK7LE3Vn175Z3WbueHb5iUnXztuWE8F31337KBqA-w61SYkDVSglUz5tMoTtp2qvzvrUo4/s1600/sansorg.png"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png"
     },
     {
-      "id": "amanz-bfe0a6b6c8ab",
-      "title": "Insta360 Ace Pro 3 Kini Rasmi Dengan Sistem Lensa Boleh Tukar Dan Sensor Lebih Besar",
-      "url": "https://cms.amanz.my/2026590710/#utm_source=rss&utm_medium=rss&utm_campaign=insta360-ace-pro-3-kini-rasmi-dengan-sistem-lensa-boleh-tukar-dan-sensor-lebih-besar",
-      "summary": "Ace Pro 3 diperkenalkan di China sebagai kamera aksi baharu daripada Insta360. Model ini hadir dengan beberapa penambahbaikan termasuk sistem lensa boleh tukar, sistem autofokus yang dipertingkatkan serta sensor yang lebih besar. Penggunaan sistem lensa boleh tukar membolehkan kamera menyokong pelbagai jenis rakaman menerusi pilihan lensa yang berbeza. Pengguna boleh bertukar antara lensa sudut lebar […]",
-      "publishedAt": "2026-12-02T10:03:28.000Z",
+      "id": "amanz-4e4766c03433",
+      "title": "Samsung Bakal Mengadakan Acara Khas Menjelang CES 2027",
+      "url": "https://cms.amanz.my/2026590872/#utm_source=rss&utm_medium=rss&utm_campaign=samsung-bakal-mengadakan-acara-khas-menjelang-ces-2027",
+      "summary": "Samsung Electronics akan memulakan tahun 2027 dengan menganjurkan acara khas The First Look 2027 di Las Vegas pada 4 Januari 2027. Menerusi acara itu, Samsung akan memperkenalkan pelbagai produk dan teknologi baharu, di samping berkongsi hala tuju terbaharu bagi bahagian Device eXperience (DX). Bagaimanapun, jenama itu masih belum mengumumkan sebarang produk secara khusus. Setakat ini, […]",
+      "publishedAt": "2026-12-03T14:04:57.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Insta360-Ace-Pro-3-2-edited.webp"
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/samsung-CES-2027.png"
     },
     {
-      "id": "amanz-89ad668d7072",
-      "title": "Jensen Huang Akhirnya Mengaku Cip NVIDIA Telah Dilencongkan Ke China",
-      "url": "https://cms.amanz.my/2026590703/#utm_source=rss&utm_medium=rss&utm_campaign=jensen-huang-akhirnya-mengaku-cip-nvidia-telah-dilencongkan-ke-china",
-      "summary": "Jensen Huang, akhirnya mengakui di bawah sumpah bahawa sebahagian cip kecerdasan buatan (AI) NVIDIA telah dilencongkan ke China menurut laporan Bloomberg. Ini kali pertama NVIDIA mengaku ini berlaku setelah melakukan penafian ianya berlaku sejak beberapa tahun kebelakangan ini. Ahli Kongres Amerika Syarikat Greg Meeks berkata Huang kini bersetuju bahawa memang terdapat cip NVIDIA yang dilencongkan […]",
-      "publishedAt": "2026-12-02T09:31:25.000Z",
+      "id": "soyacincau-e2594b1bac26",
+      "title": "Huawei’s HarmonyOS 5, 6 and 7 now run on over 103 million devices",
+      "url": "https://soyacincau.com/2026/12/03/huawei-harmonyos-over-103-million-devices-12-million-developers/",
+      "summary": "Huawei has reached a major milestone for its homegrown operating system, HarmonyOS, with over 103 million devices now running HarmonyOS 5, 6 and 7. The Chinese tech giant also has over 12 million registered developers, with more than 460,000 apps and services available on Huawei AppGallery. To mark the achievement, Huawei recently held an award […]",
+      "publishedAt": "2026-12-03T10:37:14.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261203-huawei-pura-x-max-150x150.jpg"
+    },
+    {
+      "id": "amanz-d7dc280dc0de",
+      "title": "Xiaomi 18 Diperlihatkan Tanpa Skrin Sekunder",
+      "url": "https://cms.amanz.my/2026590854/#utm_source=rss&utm_medium=rss&utm_campaign=xiaomi-18-diperlihatkan-tanpa-skrin-sekunder",
+      "summary": "Xiaomi 18 mula diacah menerusi laman web rasminya di China sekali gus memberi petanda bahawa pelancarannya semakin hampir. Menariknya, model ini tidak lagi menggunakan skrin sekunder seperti siri Xiaomi 18 Pro sebelum ini. Sebaliknya, ia hadir dengan rekaan yang lebih mirip kepada Xiaomi 15 Gabungan bingkai rata dan sisi melengkung digunakan pada peranti ini yang […]",
+      "publishedAt": "2026-12-03T09:14:31.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2025/04/image-57-805x453.png"
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Xiaomi-18-001.jpg"
     },
     {
-      "id": "amanz-97ff0216bf5a",
-      "title": "Gangguan Perkhidmatan BigPay Jejaskan Beberapa Fungsi Utama",
-      "url": "https://cms.amanz.my/2026590697/#utm_source=rss&utm_medium=rss&utm_campaign=gangguan-perkhidmatan-bigpay-jejaskan-beberapa-fungsi-utama",
-      "summary": "BigPay memaklumkan bahawa masalah yang menjejaskan fungsi tambah nilai akaun dan pengeluaran wang daripada Stash masih belum pulih sepenuhnya. Gangguan tersebut turut menjejaskan pengguna yang bergantung kepada simpanan dalam Stash untuk kegunaan harian apabila pengeluaran wang tidak dapat dilakukan seperti biasa. BigPay memberi jaminan bahawa wang pengguna berada dalam keadaan selamat manakala permintaan pengeluara…",
-      "publishedAt": "2026-12-02T08:37:05.000Z",
+      "id": "amanz-ef8438074ea8",
+      "title": "Dan Clancy Umum Peletakan Jawatan Sebagai CEO Twitch",
+      "url": "https://cms.amanz.my/2026590848/#utm_source=rss&utm_medium=rss&utm_campaign=dan-clancy-umum-peletakan-jawatan-sebagai-ceo-twitch",
+      "summary": "CEO Twitch, Dan Clancy kini berundur daripada jawatannya selepas hampir empat tahun memimpin platform penstriman tersebut. Pengumuman itu dibuat menerusi surat terbuka kepada komuniti yang menurutnya mungkin mengejutkan ramai pihak. Beliau bagaimanapun tidak akan meninggalkan jawatan tersebut serta-merta sebaliknya menunggu sehingga penggantinya dilantik. Menurut Clancy, Twitch kini berada dalam kedudukan yang lebih…",
+      "publishedAt": "2026-12-03T08:21:52.000Z",
       "source": "Amanz",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2025/03/BigPay-805x453.jpg"
+      "image": "https://cms.amanz.my/wp-content/uploads/2024/05/Twitch-805x453.jpeg"
     },
     {
-      "id": "soyacincau-b846d082eb69",
-      "title": "TQ Wuling Porta EV CKD is officially under production at Segambut",
-      "url": "https://soyacincau.com/2026/12/02/tq-wuling-porta-ev-ckd-under-production-segambut/",
-      "summary": "The first batch of TQ Wuling Porta EV has begun rolling off the assembly line at Tan Chong Group’s manufacturing facility in Jalan Segambut, Kuala Lumpur. Marking the brand’s second locally assembled (CKD) vehicle in Malaysia—and its first CKD commercial EV—the rollout comes less than a year after local production of the TQ Wuling Bingo […]",
-      "publishedAt": "2026-12-02T07:12:21.000Z",
+      "id": "soyacincau-424b879db4bb",
+      "title": "BMW iX3 40L confirmed for Malaysia in 2027: Will it be priced lower than the iX3 50?",
+      "url": "https://soyacincau.com/2026/12/03/bmw-ix3-40l-confirmed-malaysia-2027-will-it-be-cheaper/",
+      "summary": "BMW Malaysia has confirmed that the new BMW iX3 Long Wheelbase version will arrive in Malaysia in 2027. The announcement comes shortly after the company opened its registration of interest for the China-built Neue Klasse electric SUV. In its latest teaser, BMW Malaysia highlighted the iX3 Long Wheelbase’s extended wheelbase of 108mm, which promises more […]",
+      "publishedAt": "2026-12-03T06:30:27.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261202-tq-wuling-porta-ev-ckd-start03-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/11/261124-bmw-ix3-LWB-03-150x150.jpg"
     },
     {
-      "id": "soyacincau-232ade5c01cd",
-      "title": "Mr.Robot opens Robotique at Mid Valley Megamall KL, featuring over 30 robotics and AI gadgets",
-      "url": "https://soyacincau.com/2026/12/02/mr-robot-robotique-mid-valley-kl-robotics-ai-gadgets/",
-      "summary": "Malaysian robotics and artificial intelligence (AI) company Mr.Robot has opened Robotique, its first robotics and AI lifestyle store, at Mid Valley Megamall in Kuala Lumpur. Officially opened on 1st December 2026, the store features over 30 products from 15 international brands, which include humanoid robots, AI-powered pet companions, smart glasses and AI productivity devices. Unlike […]",
-      "publishedAt": "2026-12-02T02:36:46.000Z",
+      "id": "soyacincau-e1168353bf5e",
+      "title": "DC Handal deploys 9 EV Charging bays at Sungei Wang Plaza",
+      "url": "https://soyacincau.com/2026/12/03/dc-handal-ev-charger-plaza-sungei-wang-ac-dc/",
+      "summary": "Sungei Wang Plaza in Bukit Bintang now gets a total of 9 new EV charging bays with the latest deployment by DC Handal. The Charge Point Operator has deployed a combination of AC and DC charge points, turning the mall’s basement carpark into a sizeable EV charging hub. Prior to this, there’s only one EV […]",
+      "publishedAt": "2026-12-03T05:47:00.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261202-robotique-mr-robot-mid-valley-launch-02-150x150.jpg"
-    },
-    {
-      "id": "soyacincau-d1ef9f1228e1",
-      "title": "TNB Electron deploys 240kW DC Charger and 30x 22kW AC Charge points at Menara TNB Gold Bangsar",
-      "url": "https://soyacincau.com/2026/12/01/tnb-electron-240kw-dc-22kw-ac-charger-menara-tnb-gold-bangsar/",
-      "summary": "TNB Electron is expanding its EV charging infrastructure at its own premises in Bangsar and the latest deployment is bigger than their recent Balai Islam installation. The Charge Point Operator has turned on not just a 240kW DC Charger but also 30x 22kW AC Charge Points in the building. As usual, TNB Electron is offering […]",
-      "publishedAt": "2026-12-01T15:27:17.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261201-wisma-tnb-gold-bangsar-ev-charger-electron-03-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261203-dc-handal-sungei-wang-plaza-ev-charger-01-150x150.jpg"
     }
   ]
 }
