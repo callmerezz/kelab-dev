@@ -2,14 +2,194 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "the-verge-7dba4639c09b",
-      "title": "Googlebooks now let you remap Caps Lock",
-      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-      "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the […]",
-      "publishedAt": "2026-12-04T11:02:49.000Z",
+      "id": "soyacincau-a014989bc5c5",
+      "title": "After SOCAR, TREVO car-sharing platform is shutting down in Malaysia",
+      "url": "https://soyacincau.com/2026/12/05/trevo-socar-p2p-car-sharing-service-shuts-down-in-malaysia/",
+      "summary": "Following the shutdown of SOCAR in August, its peer-to-peer car-sharing platform, TREVO, is also shutting down in Malaysia. Existing users have received notification this morning informing them that the service will stop accepting new bookings effective today, 5th December 2026. According to TREVO, all bookings starting on or after 3rd January 2027 will be cancelled […]",
+      "publishedAt": "2026-12-05T03:43:14.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2020/09/200918-Trevo-Socar-launch-3-150x150.jpg"
+    },
+    {
+      "id": "techcrunch-39c310c23ba3",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "amanz-daf9dec51178",
+      "title": "Nilai Bitcoin Jatuh Bawah RM200,000",
+      "url": "https://cms.amanz.my/2026591004/#utm_source=rss&utm_medium=rss&utm_campaign=nilai-bitcoin-jatuh-bawah-rm200000",
+      "summary": "Nilai Bitcoin dilihat terus jatuh secara mendadak, dan kini telah jatuh dibawah RM200,000 atau $50,000. Angka ini sekaligus memperlihatkan nilai terendah Bitcoin dalam tempoh 2 tahun. Kali terakhir ia dibawah RM200,000 adalah pada awal Januari 2024 lepas. Kejatuhan ini adalah disebabkan oleh kebarangkalian kecerdasan buatan yang boleh mengatasi penyulitan yang digunakan oleh kriptowang termasuk Bitcoin. […]",
+      "publishedAt": "2026-12-05T00:48:49.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2020/07/bitcoin-805x537.jpeg"
+    },
+    {
+      "id": "techcrunch-8070e13f8298",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-c8b185903fcb",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+      "publishedAt": "2026-12-04T23:32:35.000Z",
       "source": "The Verge",
       "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268755_HP_Googlebook_14_laptop_review_ADiBenedetto_0005.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-17eb56105b51",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+      "publishedAt": "2026-12-04T22:57:28.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-ee843bdf93a5",
+      "title": "Drugs aren’t good for everyone",
+      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+      "publishedAt": "2026-12-04T22:57:14.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-f1f109abb3c5",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "publishedAt": "2026-12-04T22:22:13.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "techcrunch-805c523ed4bf",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "publishedAt": "2026-12-04T22:07:35.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-b0bcdf9d8c30",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
+      "publishedAt": "2026-12-04T21:42:36.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-hacker-news-aed08a179ce4",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "publishedAt": "2026-12-04T16:16:11.000Z",
+      "source": "The Hacker News",
+      "category": "Keselamatan Siber",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png"
+    },
+    {
+      "id": "soyacincau-daf715025ef3",
+      "title": "TQ Wuling Darion EV MPV spotted testing in KL, just as ROI page goes live",
+      "url": "https://soyacincau.com/2026/12/04/tq-wuling-darion-ev-mpv-spotted-in-malaysia/",
+      "summary": "Following the rollout of the locally assembled Bingo EV hatchback and Porta EV commercial van, TQ Wuling looks ready to expand its Malaysian passenger lineup into the family mover segment. All signs point to the imminent arrival of the TQ Wuling Darion, a 7-seater electrified MPV that has now popped up both online and on […]",
+      "publishedAt": "2026-12-04T15:45:14.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261204-wuling-darion-camo-my01-150x150.jpg"
+    },
+    {
+      "id": "amanz-e4c270753f96",
+      "title": "YouTrip Tambah Kuota Akses Awal Susulan Sambutan Menggalakkan",
+      "url": "https://cms.amanz.my/2026590995/#utm_source=rss&utm_medium=rss&utm_campaign=youtrip-tambah-kuota-akses-awal-susulan-sambutan-menggalakkan",
+      "summary": "Susulan sambutan yang menggalakkan terhadap YouTrip, pengendali perkhidmatan itu menambah 5,000 lagi slot akses awal untuk pasaran Malaysia. Dengan penambahan tersebut, jumlah keseluruhan kuota program akses awal meningkat kepada 10,000 pengguna. Keputusan itu dibuat selepas kuota awal sebanyak 5,000 slot habis dipenuhi dalam tempoh 36 jam sejak pendaftaran dibuka. Menerusi program akses awal tersebut, lebih […]",
+      "publishedAt": "2026-12-04T14:33:33.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/BM-YouTrip_Japan-KV.png"
+    },
+    {
+      "id": "soyacincau-886869bfdcf4",
+      "title": "Is this the first Proton e.MAS CAS EV charging hub?",
+      "url": "https://soyacincau.com/2026/12/04/proton-emas-cas-ev-charging-hub-bamboo-hills/",
+      "summary": "Back in August, Pro-Net announced plans to deploy Proton e.MAS-branded EV charging stations in partnership with ChargEV, DC Handal, and JomCharge. Although the initial rollout was slated to kick off in Q3, it is only now that we have finally seen the actual deployment. We have recently stumbled upon a Proton e.MAS co-branded EV charging […]",
+      "publishedAt": "2026-12-04T14:26:17.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261204-proton-emas-cas-bh-sc01-150x150.jpg"
+    },
+    {
+      "id": "amanz-4635a234802c",
+      "title": "WhatsApp Menguji Ciri Perkongsian Lokasi Yang Lebih Mudah",
+      "url": "https://cms.amanz.my/2026590987/#utm_source=rss&utm_medium=rss&utm_campaign=whatsapp-menguji-ciri-perkongsian-lokasi-yang-lebih-mudah",
+      "summary": "WhatsApp sedang menguji ciri baharu dikenali sebagai Location Request bagi memudahkan perkongsian lokasi antara pengguna. Melalui ciri ini, pengguna boleh meminta lokasi kenalan secara terus dalam ruang sembang tanpa perlu menghantar mesej biasa. Permintaan tersebut akan dipaparkan sebagai kad dalam ruang perbualan manakala penerima boleh memilih sama ada untuk berkongsi lokasi mereka atau mengabaikannya. Ciri […]",
+      "publishedAt": "2026-12-04T14:00:52.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/06/WhatsApp-Logo-scaled.jpg"
+    },
+    {
+      "id": "soyacincau-32c689e3fa68",
+      "title": "Malaysians love QR payments, but physical cards aren’t going away, survey finds",
+      "url": "https://soyacincau.com/2026/12/04/idemia-secure-transaction-survey-malaysians-qr-physical-cards/",
+      "summary": "Malaysia has seen rapid adoption of cashless payments, particularly with QR codes and eWallets. However, despite the growing popularity of digital payments, physical payment cards continue to play an important role among Malaysian consumers. According to IDEMIA Secure Transactions’ 2026 Global Payment Survey, Malaysians are more likely than the global average to use a combination […]",
+      "publishedAt": "2026-12-04T12:07:17.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261204-duitnow-qr-card-payment-150x150.jpg"
+    },
+    {
+      "id": "the-hacker-news-b28747164e93",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "publishedAt": "2026-12-04T12:02:04.000Z",
+      "source": "The Hacker News",
+      "category": "Keselamatan Siber",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png"
+    },
+    {
+      "id": "the-hacker-news-5b341a760154",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+      "publishedAt": "2026-12-04T11:36:14.000Z",
+      "source": "The Hacker News",
+      "category": "Keselamatan Siber",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
+    },
+    {
+      "id": "the-hacker-news-6dcd4befc65a",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "publishedAt": "2026-12-04T11:01:47.000Z",
+      "source": "The Hacker News",
+      "category": "Keselamatan Siber",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
     },
     {
       "id": "amanz-55f6f4e005c4",
@@ -20,186 +200,6 @@
       "source": "Amanz",
       "category": "Keselamatan Siber",
       "image": "https://cms.amanz.my/wp-content/uploads/2021/05/pexels-karolina-grabowska-5980888-805x537.jpeg"
-    },
-    {
-      "id": "amanz-2f2c0ba2fcbc",
-      "title": "Leica Q3 43 Monochrom Dijual Di Malaysia Pada Harga Bermula RM35,490",
-      "url": "https://cms.amanz.my/2026590969/#utm_source=rss&utm_medium=rss&utm_campaign=leica-q3-43-monochrom-dijual-di-malaysia-pada-harga-bermula-rm35490",
-      "summary": "Bagi peminat gambar hitam putih, warna sering dianggap boleh mengganggu tumpuan terhadap subjek sebenar. Seiring dengan itu, Leica memperkenalkan Q3 43 Monochrom iaitu sebuah kamera yang direka khusus untuk rakaman monokrom. Ia menggunakan sensor CMOS monokrom bingkai penuh 60MP yang hanya merakam dalam hitam putih. Sensor ini dipadankan dengan lensa APO-Summicron 43mm f/2 ASPH bagi […]",
-      "publishedAt": "2026-12-04T10:29:00.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Leica-Q3-43-Monochrom-MY-5.webp"
-    },
-    {
-      "id": "the-hacker-news-400e7dc88988",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "publishedAt": "2026-12-04T09:56:39.000Z",
-      "source": "The Hacker News",
-      "category": "Teknologi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg"
-    },
-    {
-      "id": "amanz-796e111c27be",
-      "title": "Edisi Khas Insta360 X6 Harry Potter Hadir Dengan Kawalan Suara Bertemakan Dunia Sihir",
-      "url": "https://cms.amanz.my/2026590952/#utm_source=rss&utm_medium=rss&utm_campaign=edisi-khas-insta360-x6-harry-potter-hadir-dengan-kawalan-suara-bertemakan-dunia-sihir",
-      "summary": "Meskipun sudah berlalu lebih dua dekad, dunia sihir ciptaan J.K. Rowling menerusi siri Harry Potter masih memikat jutaan peminat di seluruh dunia. Terbaharu, Insta360 meraikannya menerusi pelancaran kamera aksi X6 Harry Potter Edition yang hadir dengan pelbagai aksesori dan ciri bertemakan siri filem tersebut. Peminat setia pastinya akan mengenali pelbagai sentuhan khas pada kamera ini […]",
-      "publishedAt": "2026-12-04T09:02:17.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Insta360-X6-Harry-Potter-Edition-scaled.jpg"
-    },
-    {
-      "id": "techcrunch-f7e2efc0d738",
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
-      "publishedAt": "2026-12-04T08:50:43.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "soyacincau-21a3215acd47",
-      "title": "MySiren is ready for real emergencies, MCMC urges agencies to utilise nationwide alert system",
-      "url": "https://soyacincau.com/2026/12/04/mcmc-mysiren-early-warning-system-now-ready-for-emergency-use/",
-      "summary": "The Malaysian Communications and Multimedia Commission (MCMC) has confirmed that the testing phase for Malaysia’s national Early Warning System (EWS), MySiren, has been completed. It said that the system is now stable and ready to be used by authorised government agencies to disseminate emergency alerts to the public. During its first nationwide public test conducted […]",
-      "publishedAt": "2026-12-04T08:09:07.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/11/261130-mysiren-apple-watch-150x150.jpg"
-    },
-    {
-      "id": "soyacincau-5916a92b1675",
-      "title": "BYD Flash app goes live in Malaysia: 10 sen per kWh DC charging?",
-      "url": "https://soyacincau.com/2026/12/04/byd-flash-app-live-malaysia/",
-      "summary": "The dedicated mobile app for BYD Flash Charging stations is now available in Malaysia through Apple App Store and Google Play Store. Officially called BYD Flash, the new app will essentially allow all EVs in Malaysia to utilise BYD Flash chargers, regardless of their brand. During our quick run-through of the new BYD Flash app, […]",
-      "publishedAt": "2026-12-04T08:06:06.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261204-byd-flash-app-my-sc01-150x150.jpg"
-    },
-    {
-      "id": "amanz-4caf0fb36731",
-      "title": "Claude Kini Tersedia Untuk Apple Watch",
-      "url": "https://cms.amanz.my/2026590940/#utm_source=rss&utm_medium=rss&utm_campaign=claude-kini-tersedia-untuk-apple-watch",
-      "summary": "Pengguna Apple Watch kini boleh mengakses Claude secara terus melalui jam tangan pintar mereka menggunakan arahan suara. Ini sekali gus mengurangkan keperluan untuk bergantung kepada telefon pintar bagi mendapatkan maklumat atau bantuan. Melaluinya, pengguna boleh memulakan sesi baharu atau meneruskan perbualan sedia ada terus melalui Apple Watch yang serasi. Claude turut memaparkan status semasa ketika […]",
-      "publishedAt": "2026-12-04T08:03:53.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Claude-Kini-Tersedia-Untuk-Apple-Watch-1.jpg"
-    },
-    {
-      "id": "the-hacker-news-1d8197261896",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
-      "publishedAt": "2026-12-04T07:26:58.000Z",
-      "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png"
-    },
-    {
-      "id": "the-hacker-news-793940aac370",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
-      "publishedAt": "2026-12-04T07:08:57.000Z",
-      "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png"
-    },
-    {
-      "id": "soyacincau-4db20445c638",
-      "title": "Malaysia gets Southeast Asia’s first Keenon robot-elevator OBU integration, enabling autonomous deliveries between floors",
-      "url": "https://soyacincau.com/2026/12/04/chin-hin-group-property-keenon-robot-elevator-obu-kl/",
-      "summary": "You’ve probably seen robots delivering food to your table at restaurants, but what about a delivery robot that can call the lift, select the required floor and deliver items on its own? Chin Hin Group Property (CHGP) has deployed what it claims to be Southeast Asia’s first Keenon robot-elevator One Beat Unit (OBU) integration in […]",
-      "publishedAt": "2026-12-04T05:27:06.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261204-keenon-butlerbot-w3-01-150x150.jpg"
-    },
-    {
-      "id": "soyacincau-1aab1622caa8",
-      "title": "YouTrip Malaysia hits 5,000 sign-ups in 36 hours, opens 5,000 more early access slots",
-      "url": "https://soyacincau.com/2026/12/04/youtrip-malaysia-travel-card-hits-5000-sign-ups-opens-extra-slots/",
-      "summary": "Just two days after announcing early Beta access for Malaysia, YouTrip has received an overwhelming response for its multi-currency travel wallet. According to YouTrip, it has hit its initial target of 5,000 Early Access sign-ups in just 36 hours. In response to the strong demand and growing waitlist, YouTrip is now opening up an additional 5,000 […]",
-      "publishedAt": "2026-12-04T04:35:15.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261204-youtrip-card-150x150.jpg"
-    },
-    {
-      "id": "the-hacker-news-7dc9a163ecc1",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
-      "publishedAt": "2026-12-04T04:19:14.000Z",
-      "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg"
-    },
-    {
-      "id": "techcrunch-1810fbfb37b8",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "publishedAt": "2026-12-04T00:38:56.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-458d16cbba8b",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "publishedAt": "2026-12-04T00:35:52.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-e8cc8d69a165",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "publishedAt": "2026-12-04T00:14:12.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "the-verge-c51a92da80a9",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said […]",
-      "publishedAt": "2026-12-04T00:06:25.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-1d455940003f",
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-      "publishedAt": "2026-12-03T23:15:00.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-ab09283efa5e",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
-      "publishedAt": "2026-12-03T22:59:14.000Z",
-      "source": "The Verge",
-      "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     }
   ]
 }
