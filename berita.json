@@ -2,6 +2,166 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "the-verge-ea1ea82aff36",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "source": "The Verge",
+      "category": "Keselamatan Siber",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-3579eb256111",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
+      "publishedAt": "2026-12-05T20:55:57.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-46f61d842503",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
+      "publishedAt": "2026-12-05T20:33:04.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-30dcb36e482c",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "source": "TechCrunch",
+      "category": "Keselamatan Siber",
+      "image": null
+    },
+    {
+      "id": "the-verge-5eba77a44ffc",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "source": "The Verge",
+      "category": "Keselamatan Siber",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-5b5935909a68",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-hacker-news-5c77d82f12d5",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "publishedAt": "2026-12-05T18:12:30.000Z",
+      "source": "The Hacker News",
+      "category": "Teknologi",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg"
+    },
+    {
+      "id": "the-hacker-news-3ccc371bffd4",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "publishedAt": "2026-12-05T17:28:53.000Z",
+      "source": "The Hacker News",
+      "category": "Keselamatan Siber",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png"
+    },
+    {
+      "id": "techcrunch-edb3ee960680",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "techcrunch-d713d88d2fef",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "amanz-96df0ba2809a",
+      "title": "Google Mula Menawarkan Android 18 Beta 1 – Untuk Telefon Pixel",
+      "url": "https://cms.amanz.my/2026591018/#utm_source=rss&utm_medium=rss&utm_campaign=google-mula-menawarkan-android-18-beta-1-untuk-telefon-pixel",
+      "summary": "Google kini bergerak pantas dalam pembangunan sistem operasi Android, dan telah mula menawarkan Android 18 Beta 1 kepada para pengguna peranti Pixel. Dengan pengenalan awal ini juga, ia dilihat kita mungkin dapat menggunakan Android 18 versi stabil akhir pada awal 2027 kelak. Sebelum ini, Android 17 menyaksikan penawaran versi Beta 1 pertama pada bulan Februari […]",
+      "publishedAt": "2026-12-05T16:34:45.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2025/07/Samsung-Galaxy-Z-Fold7-One-UI-8-Android-16-805x453.jpg"
+    },
+    {
+      "id": "amanz-79eee597a70f",
+      "title": "Oppo Watch 5 Dilancarkan Di Malaysia Pada Harga Bermula RM599",
+      "url": "https://cms.amanz.my/2026591007/#utm_source=rss&utm_medium=rss&utm_campaign=oppo-watch-5-dilancarkan-di-malaysia-pada-harga-bermula-rm599",
+      "summary": "Oppo Watch 5 kini dilancarkan secara rasmi di Malaysia. Jam tangan pintar ini hadir dengan pelbagai ciri kesihatan, kecergasan serta fungsi pintar untuk kegunaan seharian. Antara sorotan utama Watch 5 ialah UltraBurn Mode yang membantu pengguna meningkatkan keberkesanan pembakaran lemak berdasarkan data kesihatan dan kecergasan peribadi. Jam tangan ini menyokong 35 mod senaman kardio, menyediakan […]",
+      "publishedAt": "2026-12-05T12:46:07.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/OPPO-Watch-5-Product-KV-Landscape-2-1.jpg"
+    },
+    {
+      "id": "soyacincau-bb4f5e7a6dee",
+      "title": "Oppo Watch 5 Malaysia: Ultra-slim smartwatch with 10-day battery priced from RM599",
+      "url": "https://soyacincau.com/2026/12/05/oppo-watch-5-malaysia-launch-price-specs/",
+      "summary": "The Oppo Watch 5 is now officially available in Malaysia, offering a slim and lightweight smartwatch with a 3,000-nit AMOLED display and up to 10 days of battery life. The new smartwatch also introduces Oppo’s UltraBurn Mode, which provides personalised guidance for fat-burning workouts. Unlike Oppo’s Watch X series, the Oppo Watch 5 runs on […]",
+      "publishedAt": "2026-12-05T11:17:16.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261205-oppo-watch-5-malaysia-05-150x150.jpg"
+    },
+    {
+      "id": "the-hacker-news-400e7dc88988",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "publishedAt": "2026-12-05T11:17:01.000Z",
+      "source": "The Hacker News",
+      "category": "Teknologi",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg"
+    },
+    {
+      "id": "the-hacker-news-c35a2012f81e",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+      "publishedAt": "2026-12-05T11:16:48.000Z",
+      "source": "The Hacker News",
+      "category": "Keselamatan Siber",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png"
+    },
+    {
+      "id": "soyacincau-e0046f8212a3",
+      "title": "ECRL tickets now on sale from RM88, only 3 train services on opening day",
+      "url": "https://soyacincau.com/2026/12/05/ecrl-tickets-now-on-sale-from-rm88-opening-day-schedule-online-queue/",
+      "summary": "Tickets sales for the East Coast Rail Link (ECRL) are now officially available ahead of its commercial operations on 12 December 2026. ECRL has also revealed its train schedules, which offer trips between Gombak and Kota Bharu in as little as four hours. However, if you’re planning to be among the first to experience the […]",
+      "publishedAt": "2026-12-05T05:19:49.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261205-ECRL-train-150x150.jpg"
+    },
+    {
       "id": "soyacincau-a014989bc5c5",
       "title": "After SOCAR, TREVO car-sharing platform is shutting down in Malaysia",
       "url": "https://soyacincau.com/2026/12/05/trevo-socar-p2p-car-sharing-service-shuts-down-in-malaysia/",
@@ -12,16 +172,6 @@
       "image": "https://soyacincau.com/wp-content/uploads/2020/09/200918-Trevo-Socar-launch-3-150x150.jpg"
     },
     {
-      "id": "techcrunch-39c310c23ba3",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
       "id": "amanz-daf9dec51178",
       "title": "Nilai Bitcoin Jatuh Bawah RM200,000",
       "url": "https://cms.amanz.my/2026591004/#utm_source=rss&utm_medium=rss&utm_campaign=nilai-bitcoin-jatuh-bawah-rm200000",
@@ -30,86 +180,6 @@
       "source": "Amanz",
       "category": "Teknologi",
       "image": "https://cms.amanz.my/wp-content/uploads/2020/07/bitcoin-805x537.jpeg"
-    },
-    {
-      "id": "techcrunch-8070e13f8298",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "publishedAt": "2026-12-05T00:14:47.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "the-verge-c8b185903fcb",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
-      "publishedAt": "2026-12-04T23:32:35.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-17eb56105b51",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
-      "publishedAt": "2026-12-04T22:57:28.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-ee843bdf93a5",
-      "title": "Drugs aren’t good for everyone",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
-      "publishedAt": "2026-12-04T22:57:14.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "techcrunch-f1f109abb3c5",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "publishedAt": "2026-12-04T22:22:13.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-805c523ed4bf",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "publishedAt": "2026-12-04T22:07:35.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "the-verge-b0bcdf9d8c30",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
-      "publishedAt": "2026-12-04T21:42:36.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-hacker-news-aed08a179ce4",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
-      "publishedAt": "2026-12-04T16:16:11.000Z",
-      "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png"
     },
     {
       "id": "soyacincau-daf715025ef3",
@@ -130,76 +200,6 @@
       "source": "Amanz",
       "category": "Teknologi",
       "image": "https://cms.amanz.my/wp-content/uploads/2026/12/BM-YouTrip_Japan-KV.png"
-    },
-    {
-      "id": "soyacincau-886869bfdcf4",
-      "title": "Is this the first Proton e.MAS CAS EV charging hub?",
-      "url": "https://soyacincau.com/2026/12/04/proton-emas-cas-ev-charging-hub-bamboo-hills/",
-      "summary": "Back in August, Pro-Net announced plans to deploy Proton e.MAS-branded EV charging stations in partnership with ChargEV, DC Handal, and JomCharge. Although the initial rollout was slated to kick off in Q3, it is only now that we have finally seen the actual deployment. We have recently stumbled upon a Proton e.MAS co-branded EV charging […]",
-      "publishedAt": "2026-12-04T14:26:17.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261204-proton-emas-cas-bh-sc01-150x150.jpg"
-    },
-    {
-      "id": "amanz-4635a234802c",
-      "title": "WhatsApp Menguji Ciri Perkongsian Lokasi Yang Lebih Mudah",
-      "url": "https://cms.amanz.my/2026590987/#utm_source=rss&utm_medium=rss&utm_campaign=whatsapp-menguji-ciri-perkongsian-lokasi-yang-lebih-mudah",
-      "summary": "WhatsApp sedang menguji ciri baharu dikenali sebagai Location Request bagi memudahkan perkongsian lokasi antara pengguna. Melalui ciri ini, pengguna boleh meminta lokasi kenalan secara terus dalam ruang sembang tanpa perlu menghantar mesej biasa. Permintaan tersebut akan dipaparkan sebagai kad dalam ruang perbualan manakala penerima boleh memilih sama ada untuk berkongsi lokasi mereka atau mengabaikannya. Ciri […]",
-      "publishedAt": "2026-12-04T14:00:52.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/06/WhatsApp-Logo-scaled.jpg"
-    },
-    {
-      "id": "soyacincau-32c689e3fa68",
-      "title": "Malaysians love QR payments, but physical cards aren’t going away, survey finds",
-      "url": "https://soyacincau.com/2026/12/04/idemia-secure-transaction-survey-malaysians-qr-physical-cards/",
-      "summary": "Malaysia has seen rapid adoption of cashless payments, particularly with QR codes and eWallets. However, despite the growing popularity of digital payments, physical payment cards continue to play an important role among Malaysian consumers. According to IDEMIA Secure Transactions’ 2026 Global Payment Survey, Malaysians are more likely than the global average to use a combination […]",
-      "publishedAt": "2026-12-04T12:07:17.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261204-duitnow-qr-card-payment-150x150.jpg"
-    },
-    {
-      "id": "the-hacker-news-b28747164e93",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
-      "publishedAt": "2026-12-04T12:02:04.000Z",
-      "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png"
-    },
-    {
-      "id": "the-hacker-news-5b341a760154",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
-      "publishedAt": "2026-12-04T11:36:14.000Z",
-      "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
-    },
-    {
-      "id": "the-hacker-news-6dcd4befc65a",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
-      "publishedAt": "2026-12-04T11:01:47.000Z",
-      "source": "The Hacker News",
-      "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
-    },
-    {
-      "id": "amanz-55f6f4e005c4",
-      "title": "Nilai Wang Kripto Utama Menjunam Kerana Risau Kriptografi Boleh Dipintas",
-      "url": "https://cms.amanz.my/2026590973/#utm_source=rss&utm_medium=rss&utm_campaign=nilai-wang-kripto-utama-menjunam-kerana-risau-kriptografi-boleh-dipintas",
-      "summary": "Semalam Agensi Keselamatan Negara Amerika Syarikat (NSA) memberikan gesaan supaya sistem kriptografi pasca-kuantum (PQC) mula digunakan oleh semua sistem keselamatan negara AS. Ini berikutan kerisauan sistem kriptografi yang digunakan sekarang boleh dipintas oleh kecerdasan buatan (AI) yang semakin berkemampuan. Gesaan NSA disokong oleh Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, dan Oracle meng…",
-      "publishedAt": "2026-12-04T10:39:04.000Z",
-      "source": "Amanz",
-      "category": "Keselamatan Siber",
-      "image": "https://cms.amanz.my/wp-content/uploads/2021/05/pexels-karolina-grabowska-5980888-805x537.jpeg"
     }
   ]
 }
