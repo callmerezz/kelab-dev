@@ -2,64 +2,144 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "the-verge-ea1ea82aff36",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
-      "publishedAt": "2026-12-05T22:46:47.000Z",
-      "source": "The Verge",
-      "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "id": "amanz-960132b28589",
+      "title": "Micron Akan Berhenti Mengeluarkan Memori Untuk Telefon Pintar",
+      "url": "https://cms.amanz.my/2026591031/#utm_source=rss&utm_medium=rss&utm_campaign=micron-akan-berhenti-mengeluarkan-memori-untuk-telefon-pintar",
+      "summary": "Selepas tidak lagi menawarkan storan untuk pengguna di bawah jenama Crucial tahun lalu. Kini mereka semakin hampir untuk tidak lagi menawarkan cip NAND untuk digunakan pada telefon pintar kerana memberikan tumpuan kepada keperluan pusat data. CEO Micron, Sanjay Mehrotra dipetik berkata syarikat telah “hampir keluar sepenuhnya” daripada NAND mudah alih dan kini memberi tumpuan kepada […]",
+      "publishedAt": "2026-12-07T03:50:25.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2023/06/Micron-UFS-4.0-805x453.jpg"
     },
     {
-      "id": "the-verge-3579eb256111",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
-      "publishedAt": "2026-12-05T20:55:57.000Z",
+      "id": "soyacincau-bca9e011035e",
+      "title": "Realme 12.12 Sale: Smartphones from RM499, discounts up to 60% on Shopee, Lazada and TikTok Shop",
+      "url": "https://soyacincau.com/2026/12/07/realme-12-12-sale-smartphones-accessories-2026/",
+      "summary": "If you’re looking to get a new smartphone before the end of the year, here’s a sale you won’t want to miss. Realme Malaysia is offering discounts of up to 60% in conjunction with the upcoming 12.12 sale. Available across Shopee, Lazada and TikTok Shop, the smartphone brand is also offering complimentary accessories and free […]",
+      "publishedAt": "2026-12-07T03:47:53.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261207-realme-12-12-2026-sale-2-150x150.jpg"
+    },
+    {
+      "id": "amanz-81ffa7ea1f91",
+      "title": "Jurugambar Imej Latar Belakang Ikonik Windows XP Meninggal Dunia",
+      "url": "https://cms.amanz.my/2026591024/#utm_source=rss&utm_medium=rss&utm_campaign=jurugambar-imej-latar-belakang-ikonik-windows-xp-meninggal-dunia",
+      "summary": "Charles O’Rea, jurugambar yang merakam gambar latar belakang ikonik Windows XP meninggal dunia pada usia 84 tahun disebabkan oleh penyakit kanser. Beliau meninggal dunia pada 17 November tetapi kematian hanya diumumkan kepada umum menerusi San Francisco Chronicle pada Sabtu lalu. Gambar “Bliss” dengan bukit menghijau serta langit biru yang cerah menjadi imej latar belakang Windows […]",
+      "publishedAt": "2026-12-07T03:10:14.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2011/11/win-xp-01.jpg"
+    },
+    {
+      "id": "soyacincau-45a7c00185d7",
+      "title": "Samsung SmartPlan: Buy phones, TVs and appliances with 0% instalments and extended protection",
+      "url": "https://soyacincau.com/2026/12/07/samsung-smartplan-buy-devices-with-after-sales-extended-protection-included-monthly-instalments/",
+      "summary": "Samsung Malaysia has introduced Samsung SmartPlan, a new purchase programme which allows consumers to own Samsung devices and home appliances through affordable monthly instalments, bundled with additional after-sales care and maintenance services. With 0% fee instalments of up to 60 months, you can get a Samsung Galaxy smartphone from as low as RM10.91/month, a 55″ […]",
+      "publishedAt": "2026-12-07T03:07:10.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261207-samsung-smartplan-hero-150x150.jpg"
+    },
+    {
+      "id": "amanz-9e3d7f13cf5c",
+      "title": "Samsung Wallet Malaysia Kini Menambah Sokongan Untuk ShopeePay",
+      "url": "https://cms.amanz.my/2026591021/#utm_source=rss&utm_medium=rss&utm_campaign=samsung-wallet-malaysia-kini-menambah-sokongan-untuk-shopeepay",
+      "summary": "Lanjutan pengumuman kerjasama tempoh hari, kini pihak Samsung telah mula menambah sokongan ShopeePay pada Samsung Wallet. Dengan langkah ini, anda boleh menambah akaun ShopeePay anda ke Samsung Wallet, dan seterusnya menggunakan ia dalam melakukan pembayaran. Ciri ShopeePay ini disokong pada bahagian QR, membolehkan pengguna menggunakan Samsung Wallet dalam melakukan bayaran menggunakan QR, dan melakukannya melalui…",
+      "publishedAt": "2026-12-07T01:36:15.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/11/Samsung-Wallet-SPay-1.jpg"
+    },
+    {
+      "id": "the-verge-62888268fe0e",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+      "publishedAt": "2026-12-07T01:05:21.000Z",
       "source": "The Verge",
       "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "the-verge-46f61d842503",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
-      "publishedAt": "2026-12-05T20:33:04.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "techcrunch-30dcb36e482c",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "id": "techcrunch-2a85c7e34ed3",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
       "source": "TechCrunch",
-      "category": "Keselamatan Siber",
+      "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-verge-5eba77a44ffc",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
-      "publishedAt": "2026-12-05T19:49:32.000Z",
-      "source": "The Verge",
-      "category": "Keselamatan Siber",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "techcrunch-5b5935909a68",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "id": "techcrunch-b6ed7718b1b9",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
+    },
+    {
+      "id": "techcrunch-5a04c1dedace",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-2d5f451276cd",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-ead0e3702477",
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]",
+      "publishedAt": "2026-12-06T18:25:27.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-74b224db8787",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "publishedAt": "2026-12-06T17:05:00.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-37a15557d782",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "soyacincau-e72fe1c26ce6",
+      "title": "Vivo X Fold 6 Malaysia: 200MP ZEISS camera, 6,900mAh battery and Dimensity 9500, now available for RM8,299",
+      "url": "https://soyacincau.com/2026/12/06/vivo-x-fold-6-malaysia-launch-price-specs/",
+      "summary": "Vivo has officially launched its latest flagship foldable smartphone, the Vivo X Fold 6, in Malaysia. The new foldable features a large 8.02-inch inner display, a MediaTek Dimensity 9500 Super Edition chip, a 200MP ZEISS main camera and a massive 6,900mAh battery. Besides flagship hardware, the Vivo X Fold 6 introduces OriginOS 7 Fold with […]",
+      "publishedAt": "2026-12-06T04:48:48.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261206-vivo-x-fold-6-00-150x150.jpg"
     },
     {
       "id": "the-hacker-news-5c77d82f12d5",
@@ -82,26 +162,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png"
     },
     {
-      "id": "techcrunch-edb3ee960680",
-      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-      "publishedAt": "2026-12-05T17:00:00.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-d713d88d2fef",
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "publishedAt": "2026-12-05T16:45:11.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
       "id": "amanz-96df0ba2809a",
       "title": "Google Mula Menawarkan Android 18 Beta 1 – Untuk Telefon Pixel",
       "url": "https://cms.amanz.my/2026591018/#utm_source=rss&utm_medium=rss&utm_campaign=google-mula-menawarkan-android-18-beta-1-untuk-telefon-pixel",
@@ -110,16 +170,6 @@
       "source": "Amanz",
       "category": "Teknologi",
       "image": "https://cms.amanz.my/wp-content/uploads/2025/07/Samsung-Galaxy-Z-Fold7-One-UI-8-Android-16-805x453.jpg"
-    },
-    {
-      "id": "amanz-79eee597a70f",
-      "title": "Oppo Watch 5 Dilancarkan Di Malaysia Pada Harga Bermula RM599",
-      "url": "https://cms.amanz.my/2026591007/#utm_source=rss&utm_medium=rss&utm_campaign=oppo-watch-5-dilancarkan-di-malaysia-pada-harga-bermula-rm599",
-      "summary": "Oppo Watch 5 kini dilancarkan secara rasmi di Malaysia. Jam tangan pintar ini hadir dengan pelbagai ciri kesihatan, kecergasan serta fungsi pintar untuk kegunaan seharian. Antara sorotan utama Watch 5 ialah UltraBurn Mode yang membantu pengguna meningkatkan keberkesanan pembakaran lemak berdasarkan data kesihatan dan kecergasan peribadi. Jam tangan ini menyokong 35 mod senaman kardio, menyediakan […]",
-      "publishedAt": "2026-12-05T12:46:07.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/OPPO-Watch-5-Product-KV-Landscape-2-1.jpg"
     },
     {
       "id": "soyacincau-bb4f5e7a6dee",
@@ -150,56 +200,6 @@
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png"
-    },
-    {
-      "id": "soyacincau-e0046f8212a3",
-      "title": "ECRL tickets now on sale from RM88, only 3 train services on opening day",
-      "url": "https://soyacincau.com/2026/12/05/ecrl-tickets-now-on-sale-from-rm88-opening-day-schedule-online-queue/",
-      "summary": "Tickets sales for the East Coast Rail Link (ECRL) are now officially available ahead of its commercial operations on 12 December 2026. ECRL has also revealed its train schedules, which offer trips between Gombak and Kota Bharu in as little as four hours. However, if you’re planning to be among the first to experience the […]",
-      "publishedAt": "2026-12-05T05:19:49.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261205-ECRL-train-150x150.jpg"
-    },
-    {
-      "id": "soyacincau-a014989bc5c5",
-      "title": "After SOCAR, TREVO car-sharing platform is shutting down in Malaysia",
-      "url": "https://soyacincau.com/2026/12/05/trevo-socar-p2p-car-sharing-service-shuts-down-in-malaysia/",
-      "summary": "Following the shutdown of SOCAR in August, its peer-to-peer car-sharing platform, TREVO, is also shutting down in Malaysia. Existing users have received notification this morning informing them that the service will stop accepting new bookings effective today, 5th December 2026. According to TREVO, all bookings starting on or after 3rd January 2027 will be cancelled […]",
-      "publishedAt": "2026-12-05T03:43:14.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2020/09/200918-Trevo-Socar-launch-3-150x150.jpg"
-    },
-    {
-      "id": "amanz-daf9dec51178",
-      "title": "Nilai Bitcoin Jatuh Bawah RM200,000",
-      "url": "https://cms.amanz.my/2026591004/#utm_source=rss&utm_medium=rss&utm_campaign=nilai-bitcoin-jatuh-bawah-rm200000",
-      "summary": "Nilai Bitcoin dilihat terus jatuh secara mendadak, dan kini telah jatuh dibawah RM200,000 atau $50,000. Angka ini sekaligus memperlihatkan nilai terendah Bitcoin dalam tempoh 2 tahun. Kali terakhir ia dibawah RM200,000 adalah pada awal Januari 2024 lepas. Kejatuhan ini adalah disebabkan oleh kebarangkalian kecerdasan buatan yang boleh mengatasi penyulitan yang digunakan oleh kriptowang termasuk Bitcoin. […]",
-      "publishedAt": "2026-12-05T00:48:49.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2020/07/bitcoin-805x537.jpeg"
-    },
-    {
-      "id": "soyacincau-daf715025ef3",
-      "title": "TQ Wuling Darion EV MPV spotted testing in KL, just as ROI page goes live",
-      "url": "https://soyacincau.com/2026/12/04/tq-wuling-darion-ev-mpv-spotted-in-malaysia/",
-      "summary": "Following the rollout of the locally assembled Bingo EV hatchback and Porta EV commercial van, TQ Wuling looks ready to expand its Malaysian passenger lineup into the family mover segment. All signs point to the imminent arrival of the TQ Wuling Darion, a 7-seater electrified MPV that has now popped up both online and on […]",
-      "publishedAt": "2026-12-04T15:45:14.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261204-wuling-darion-camo-my01-150x150.jpg"
-    },
-    {
-      "id": "amanz-e4c270753f96",
-      "title": "YouTrip Tambah Kuota Akses Awal Susulan Sambutan Menggalakkan",
-      "url": "https://cms.amanz.my/2026590995/#utm_source=rss&utm_medium=rss&utm_campaign=youtrip-tambah-kuota-akses-awal-susulan-sambutan-menggalakkan",
-      "summary": "Susulan sambutan yang menggalakkan terhadap YouTrip, pengendali perkhidmatan itu menambah 5,000 lagi slot akses awal untuk pasaran Malaysia. Dengan penambahan tersebut, jumlah keseluruhan kuota program akses awal meningkat kepada 10,000 pengguna. Keputusan itu dibuat selepas kuota awal sebanyak 5,000 slot habis dipenuhi dalam tempoh 36 jam sejak pendaftaran dibuka. Menerusi program akses awal tersebut, lebih […]",
-      "publishedAt": "2026-12-04T14:33:33.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/BM-YouTrip_Japan-KV.png"
     }
   ]
 }
