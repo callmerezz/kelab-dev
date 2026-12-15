@@ -2,204 +2,204 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "amanz-d563c0f1eb49",
-      "title": "Xiaomi 18 Pro Max Bakal Ditawarkan Dengan Memori Dan Storan Lebih Besar",
-      "url": "https://cms.amanz.my/2026592082/#utm_source=rss&utm_medium=rss&utm_campaign=xiaomi-18-pro-max-bakal-ditawarkan-dengan-memori-dan-storan-lebih-besar",
-      "summary": "Xiaomi Malaysia mula mengacah kehadiran Xiaomi 18 Pro Max dengan kapasiti memori dan storan lebih besar. Menerusi perkongsian di media sosial rasmi, jenama itu memaparkan angka 16+1 yang dipercayai merujuk kepada padanan 16GB RAM dan storan 1TB sekali gus berpotensi menjadikannya konfigurasi paling tinggi dalam siri tersebut. Buat masa ini, Xiaomi masih belum mendedahkan harga […]",
-      "publishedAt": "2026-12-14T10:09:00.000Z",
-      "source": "Amanz",
+      "id": "techcrunch-6b33622465ae",
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "summary": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "publishedAt": "2026-12-15T16:07:47.000Z",
+      "source": "TechCrunch",
       "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Xiaomi-Baru-1-edited.jpg"
+      "image": null
     },
     {
-      "id": "the-hacker-news-891a414a1001",
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
-      "publishedAt": "2026-12-14T10:03:00.000Z",
+      "id": "the-verge-ff95f8a8cc40",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
+      "publishedAt": "2026-12-15T16:03:16.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-45132e2366ad",
+      "title": "The Dia browser is going all in on the split screen",
+      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+      "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it more than anything.\" That might sound like it puts an AI […]",
+      "publishedAt": "2026-12-15T15:30:00.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/CleanShot-2026-12-15-at-9.13.06-AM.png?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-6043eb3673f2",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "publishedAt": "2026-12-15T15:11:14.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "techcrunch-129b3f30da2c",
+      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+      "summary": "The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.",
+      "publishedAt": "2026-12-15T15:02:42.000Z",
+      "source": "TechCrunch",
+      "category": "Teknologi",
+      "image": null
+    },
+    {
+      "id": "the-verge-8623b4bc31de",
+      "title": "Tesla gets the green light for FSD rollout in Europe",
+      "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+      "summary": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is \"ready to go,\" and that rollout will begin once formal […]",
+      "publishedAt": "2026-12-15T14:57:35.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-36e8742778d8",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "publishedAt": "2026-12-15T14:28:43.000Z",
+      "source": "TechCrunch",
+      "category": "Keselamatan Siber",
+      "image": null
+    },
+    {
+      "id": "the-verge-601c0ea36790",
+      "title": "Apple begins shipping Mac Minis assembled in Houston",
+      "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+      "summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Ternus specified \"we're proud […]",
+      "publishedAt": "2026-12-15T14:27:48.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-hacker-news-d4fc128c885d",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
+      "publishedAt": "2026-12-15T14:27:17.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg"
     },
     {
-      "id": "the-hacker-news-7adcdbc751aa",
-      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-      "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
-      "publishedAt": "2026-12-14T09:28:23.000Z",
-      "source": "The Hacker News",
-      "category": "Teknologi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg"
-    },
-    {
-      "id": "amanz-84394d404dee",
-      "title": "Honor Life Watch H3 Hadir Dengan Fungsi Pemantauan Tekanan Darah Terbina",
-      "url": "https://cms.amanz.my/2026592036/#utm_source=rss&utm_medium=rss&utm_campaign=honor-life-watch-h3-hadir-dengan-fungsi-pemantauan-tekanan-darah-terbina",
-      "summary": "Jika anda pernah melihat Huawei Watch D, produk terbaharu Honor ini kelihatan agak serupa. Menerusi Life Watch H3, Honor membawakan fungsi pemantauan tekanan darah terus dari pergelangan tangan menggunakan tali dengan beg udara terbina. Honor menggunakan teknologi pengukuran tekanan darah yang biasa digunakan pada kebanyakan alat pemantauan di rumah. Pengguna boleh menetapkan bacaan automatik sepanjang […]",
-      "publishedAt": "2026-12-14T09:28:12.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Honor-Life-Watch-H3-6.jpg"
-    },
-    {
-      "id": "amanz-83727ed3324d",
-      "title": "Kerentanan Storan Awanan Microsoft Azure Menyebabkan Banyak Perkhidmatan Global Menghadapi Masalah",
-      "url": "https://cms.amanz.my/2026591994/#utm_source=rss&utm_medium=rss&utm_campaign=kerentanan-storan-awanan-microsoft-azure-menyebabkan-banyak-perkhidmatan-global-menghadapi-masalah",
-      "summary": "Microsoft Azure, platform perkomputeran awanan Microsoft telah menghadapi masalah akses malam semalam, yang menyebabkan banyak, jika tidak kesemua perkhidmatan awanan Microsoft yang bergantung kepada Azure tidak boleh diakses oleh pelbagai perkhidmatan-perkhidmatan digital global. Sepanjang malam semalam sehinggalah tengahari tadi (waktu Malaysia), Microsoft telah mengesahkan bahawa semua perkhidmatan mereka yang be…",
-      "publishedAt": "2026-12-14T08:43:28.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2020/03/MS-Azure-805x453.png"
-    },
-    {
-      "id": "amanz-3f87d0374397",
-      "title": "Rekaan Dan Pilihan Warna Realme 17 Ultra Mula Didedahkan",
-      "url": "https://cms.amanz.my/2026592002/#utm_source=rss&utm_medium=rss&utm_campaign=rekaan-dan-pilihan-warna-realme-17-ultra-mula-didedahkan",
-      "summary": "Realme akhirnya mendedahkan rekaan dan pilihan warna Realme 17 Ultra selepas mengacah kehadiran peranti tersebut sebelum ini. Perhatian sudah tentu tertumpu pada kemasan merah gelap atau Ultra Red yang digunakan selari dengan trend warna yang semakin popular dalam kalangan jenama telefon moden. Ini dipadankan dengan bingkai rata serta panel belakang bertekstur halus yang dikatakan lebih […]",
-      "publishedAt": "2026-12-14T08:22:36.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Realme-17-Ultra-scaled.jpg"
-    },
-    {
-      "id": "the-hacker-news-7bb9572f2d6a",
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
-      "publishedAt": "2026-12-14T07:57:25.000Z",
+      "id": "the-hacker-news-b1149635f405",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
+      "publishedAt": "2026-12-15T12:40:00.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg"
     },
     {
-      "id": "the-hacker-news-61c2d5348399",
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
-      "publishedAt": "2026-12-14T07:48:35.000Z",
+      "id": "the-hacker-news-0523098e8283",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+      "publishedAt": "2026-12-15T12:35:00.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg"
     },
     {
-      "id": "soyacincau-a87253021fe9",
-      "title": "Buy or Bin | Samsung Portable SSD P7: Blistering USB4 speeds in a credit-card footprint…….for a price",
-      "url": "https://soyacincau.com/2026/12/14/samsung-portable-ssd-p7-review-malaysia/",
-      "summary": "Reviewed by Putra Aziz. Buying higher-storage smartphones and laptops has become painfully expensive lately, driven largely by rising NAND flash and RAM costs across the industry. For power users who burn through storage quickly, a fast external SSD is often the smarter investment. Enter the Samsung Portable SSD P7. Samsung’s latest NVMe-based portable drive pairs […]",
-      "publishedAt": "2026-12-14T06:09:51.000Z",
+      "id": "soyacincau-8964bd338eb0",
+      "title": "Huawei Watch D3 arrives in Malaysia with 24-hour blood pressure monitoring, priced at RM1,999",
+      "url": "https://soyacincau.com/2026/12/15/huawei-watch-d3-malaysia-blood-pressure-monitoring-smartwatch-price-specs/",
+      "summary": "Huawei has introduced the Watch D3 in Malaysia, its latest smartwatch that comes with a built-in inflatable airbag to measure your blood pressure from your wrist. Besides getting a larger display, the new Watch D3 is now thinner and lighter than its predecessor, the Watch D2. On top of that, Huawei has also introduced a […]",
+      "publishedAt": "2026-12-15T12:09:19.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261210-Samsung-SSD-P7-Review-8-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261215-huawei-watch-d3-malaysia-01-150x150.jpg"
     },
     {
-      "id": "soyacincau-314bce87b7e7",
-      "title": "WhatsApp, Facebook, Instagram and Threads facing service disruptions, users unable to send photos and videos",
-      "url": "https://soyacincau.com/2026/12/14/whatsapp-facebook-instagram-down-unable-post-send-photos-video-status-xrs/",
-      "summary": "Having trouble sending photos and videos on WhatsApp? Several Meta-owned platforms including Facebook, Instagram and WhatsApp are currently experiencing a service disruption since 12:30pm. At the time of writing, we are unable to send photos, stickers or videos via WhatsApp. Even the built-in sticker creator doesn’t even work. Meanwhile, we are also getting intermittent errors […]",
-      "publishedAt": "2026-12-14T05:09:37.000Z",
+      "id": "amanz-0b9734bfc8b4",
+      "title": "Aplikasi Boost Tidak Dapat Digunakan Pengguna Sejak Semalam – Menyukarkan Urusan Pembayaran",
+      "url": "https://cms.amanz.my/2026592322/#utm_source=rss&utm_medium=rss&utm_campaign=aplikasi-boost-tidak-dapat-digunakan-pengguna-sejak-semalam-menyukarkan-urusan-pembayaran",
+      "summary": "Boost merupakan salah satu aplikasi dompet digital yang digunakan meluas oleh pengguna di Malaysia. Namun, agak mendukacitakan kerana pengguna Boost tidak dapat menggunakan aplikasi berkenaan sejak semalam. Percubaan kami sendiri memperlihatkan Boost memaparkan notis penyelenggaraan, dan memaparkan notis akan kembali dalam masa sekitar 12 jam. Melalui platform sosial, Boost menyatakan, aplikasi Boost sedang menjalan…",
+      "publishedAt": "2026-12-15T12:08:50.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2021/06/Boost-Pay-805x453.jpeg"
+    },
+    {
+      "id": "soyacincau-8fe812a2d226",
+      "title": "5 things you might have missed about the 2026 New Honda City (including its December ownership perks)",
+      "url": "https://soyacincau.com/2026/12/15/new-honda-city-2026-highlights-december-promo/",
+      "summary": "This post is brought to you by Honda. The New Honda City is already one of the most familiar sights on Malaysian roads, so it’s easy to assume you already know everything about it. When the refreshed 2026 facelift arrived locally in late September, with prices starting at RM89,900, Honda Malaysia kept the proven 1.5L […]",
+      "publishedAt": "2026-12-15T11:14:35.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261214-facebook-posting-error-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261215-Honda-City-2026-facelift-advertorial-1-150x150.jpg"
     },
     {
-      "id": "soyacincau-1e297837b985",
-      "title": "Foodpanda PandaPro subscribers can now get free Agoda VIP Diamond status for 12 months",
-      "url": "https://soyacincau.com/2026/12/14/foodpanda-pandapro-free-agoda-vip-diamond-status-for-12-months/",
-      "summary": "If you’re a FoodPanda PandaPro subscriber, you can now enjoy more savings on your next holiday. FoodPanda has announced a regional partnership with Agoda which provides its subscribers with complimentary access to Agoda’s highest membership tier for 12 months. Besides enjoying discounts on food and grocery deliveries, PandaPro subscribers can now get up to 25% off […]",
-      "publishedAt": "2026-12-14T04:45:26.000Z",
+      "id": "the-hacker-news-dd800cac0cab",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "source": "The Hacker News",
+      "category": "Keselamatan Siber",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif"
+    },
+    {
+      "id": "amanz-1afb7ac3a657",
+      "title": "10 Berita Teknologi Aeronautik Dan Aeroangkasa Paling Menarik 2026",
+      "url": "https://cms.amanz.my/2026592091/#utm_source=rss&utm_medium=rss&utm_campaign=10-berita-teknologi-aeronautik-dan-aeroangkasa-paling-menarik-2026",
+      "summary": "Tahun 2026 melihat manusia kembali melakukan misi ke bulan dengan jayanya serta Voyager 1 secara rasmi terletak lebih 1 hari cahaya daripada bumi. Ia adalah objek buatan manusia yang paling jauh daripada bumi dan akan terus bergerak jauh meneroka angkasa lepas. Berikut ialah 10 berita teknologi dan aeroangkasa paling menarik 2026. 1.MH370 Masih Gagal Ditemukan […]",
+      "publishedAt": "2026-12-15T10:18:03.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Rangkuman-2026-Aeroangkasa-Aeronautik.jpg"
+    },
+    {
+      "id": "amanz-1ca946b8b03c",
+      "title": "Lenovo Legion Go Gen 2 Akan Dilancarkan Dengan Cip Intel Arc G3 Extreme",
+      "url": "https://cms.amanz.my/2026592294/#utm_source=rss&utm_medium=rss&utm_campaign=lenovo-legion-go-gen-2-akan-dilancarkan-dengan-cip-intel-arc-g3-extreme",
+      "summary": "Lenovo dijangka melancarkan Legion Go Gen 2 dilengkapi cip siri Intel Arc G3 yang menjadikannya model Legion Go pertama yang menggunakan cip Intel selepas sekian lama menggunakan cip AMD menurut laporan Windows Latest. Penambahbaikan tidak hanya pada cip tetapi juga dilakukan pada tombol analog menggunakan suis TMR menggantikan suis Hall Effect pada model terdahulu. Rekaan […]",
+      "publishedAt": "2026-12-15T10:12:43.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2025/12/Lenovo-Legion-Go-2-A-805x453.jpg"
+    },
+    {
+      "id": "amanz-5fc53666cfc9",
+      "title": "Digital Realty Memulakan Pembangunan Pusat Data KUL12 Untuk Melengkapkan Kampus PlatformDIGITAL",
+      "url": "https://cms.amanz.my/2026592210/#utm_source=rss&utm_medium=rss&utm_campaign=digital-realty-memulakan-pembangunan-pusat-data-kul12-untuk-melengkapkan-kampus-platformdigital",
+      "summary": "Baru-baru ini, Digital Realty telah memecah tanah di Cyberjaya untuk membina pusat data KUL12 dengan kapasiti pemprosesan berkuasa 14MW untuk melengkapkan pembangunan kampus pusat data PlatformDIGITAL yang kini terdiri daripada kampus KUL10 dan KUL11. Fasiliti ini dijangka memberi lebih 6000 pelanggan Digital Realty akses tanpa halangan ke pasaran Malaysia, di samping menghubungkan perusahaan Malaysia dengan […]",
+      "publishedAt": "2026-12-15T09:57:45.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Malaysia-Groundbreaking-News-Release_Press-Photo-High-res-Edited.jpg"
+    },
+    {
+      "id": "soyacincau-1167df4f1ce3",
+      "title": "Apple TV and Apple Arcade now included with iCloud+ from RM3.90/month in Malaysia",
+      "url": "https://soyacincau.com/2026/12/15/apple-icloud-plus-include-apple-tv-arcade-music-select-malaysia/",
+      "summary": "If you’re currently paying for extra iCloud storage to back up your iPhone and other Apple devices, you’re in for a treat. Apple has announced that it is expanding its iCloud+ subscription in Malaysia to include Apple TV, Apple Arcade and Apple Music Select at no extra cost. This means you can now enjoy Apple TV […]",
+      "publishedAt": "2026-12-15T03:27:22.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261214-foodpanda-pandapro-agoda-VIP-diamond-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261215-apple-icloud-plus-apple-tv-arcade-included-150x150.jpg"
     },
     {
-      "id": "soyacincau-0cdf792c23f1",
-      "title": "Microsoft Azure hit by global outage affecting over 60 regions including Malaysia",
-      "url": "https://soyacincau.com/2026/12/14/microsoft-azure-global-outage-affect-storage-infrastructure-xrs/",
-      "summary": "Microsoft Azure is currently experiencing a global outage affecting its cloud infrastructure across more than 60 regions including Malaysia. The disruption which started in the early hours of this morning has also affected airline operations, resulting in flight cancellations. According to Microsoft’s Service Health Status page, Microsoft Azure is currently experiencing service degradation while its consumer […]",
-      "publishedAt": "2026-12-14T03:59:30.000Z",
+      "id": "soyacincau-5d6f987be003",
+      "title": "eSIM vs physical SIM: With iPhone Duo going eSIM-only, is digital really better?",
+      "url": "https://soyacincau.com/2026/12/15/tng-ewallet-esim-plans-price-malaysia/",
+      "summary": "This post is brought to you by TNG eWallet. Whether you’re navigating traffic in Bangsar or booking a ride right after landing in Bangkok, mobile data keeps your maps, messages, and bookings within reach. Traditionally, getting connected meant popping a physical SIM card into your phone or swapping one out at an airport counter when […]",
+      "publishedAt": "2026-12-15T03:14:23.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261214-microsoft-azure-outage-150x150.jpg"
-    },
-    {
-      "id": "techcrunch-7d9bd49f7a32",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "publishedAt": "2026-12-13T21:51:05.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-5d47c46e1ad6",
-      "title": "The best apps to make new friends right now",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "publishedAt": "2026-12-13T20:00:00.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "the-verge-f39ba0158385",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
-      "publishedAt": "2026-12-13T19:43:13.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "techcrunch-147ee710fd93",
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "publishedAt": "2026-12-13T19:33:17.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "techcrunch-b653e8db96ca",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "publishedAt": "2026-12-13T18:46:34.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "the-verge-f89367413d06",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
-      "publishedAt": "2026-12-13T15:34:23.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-dd5cc1bdc2f8",
-      "title": "My favorite albums of 2026",
-      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]",
-      "publishedAt": "2026-12-13T15:30:00.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-799f01580f7d",
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
-      "publishedAt": "2026-12-13T15:28:44.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": null
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261210-TnG-eSIM-advertorial-10-150x150.jpg"
     }
   ]
 }
