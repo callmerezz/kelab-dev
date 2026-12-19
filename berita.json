@@ -2,204 +2,204 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "techcrunch-7746de6878ba",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "publishedAt": "2026-12-18T01:32:25.000Z",
+      "id": "techcrunch-3dc5165d151c",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "summary": "The dire wolf story is coming apart.",
+      "publishedAt": "2026-12-19T01:10:18.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "techcrunch-19a6b5fb8cba",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "publishedAt": "2026-12-18T01:02:00.000Z",
+      "id": "amanz-e9093ad5b189",
+      "title": "Bank Islam : Perkhidmatan BIMB Web Dan BIMB Mobile TIdak Boleh Diakses Buat Sementara Waktu",
+      "url": "https://cms.amanz.my/2026592710/#utm_source=rss&utm_medium=rss&utm_campaign=bank-islam-perkhidmatan-bimb-web-dan-bimb-mobile-tidak-boleh-diakses-buat-sementara-waktu",
+      "summary": "Bank Islam kin menjadi perkhidmatan kewangan terbaru yang turut menghadapi gangguan pada perkhidmatan, membuatkan perkhidmatan BIMB Web dan BIMB Mobile tidak boleh diakses buat sementara waktu. Pihak Bank Islam menyatakan mereka sedang giat dalam membaik-pulih perkhidmatan kembali beroperasi secepat mungkin. Ia turut ditekankan yang mana wang simpanan dan juga maklumat peribadi pelanggan kekal selamat dan […]",
+      "publishedAt": "2026-12-19T01:01:42.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2023/11/BankIslam-805x453.jpeg"
+    },
+    {
+      "id": "the-verge-1169268bea83",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+      "publishedAt": "2026-12-18T23:47:42.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-d28fc1877bc1",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "source": "TechCrunch",
+      "category": "Keselamatan Siber",
+      "image": null
+    },
+    {
+      "id": "the-verge-a6e5a764e5dc",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-459b9f1e320f",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+      "publishedAt": "2026-12-18T22:37:33.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "techcrunch-d8616a9e6f8c",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "publishedAt": "2026-12-18T22:30:13.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-verge-91969b34ea7f",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
-      "publishedAt": "2026-12-17T23:52:44.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-12dee5560a34",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
-      "publishedAt": "2026-12-17T23:05:35.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-ddd84a515280",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
-      "publishedAt": "2026-12-17T23:04:20.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "techcrunch-92a3a67a6a2d",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "publishedAt": "2026-12-17T22:55:45.000Z",
+      "id": "techcrunch-5600f3c41c06",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "publishedAt": "2026-12-18T22:19:44.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "techcrunch-35b54e5f8243",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "publishedAt": "2026-12-17T22:16:36.000Z",
-      "source": "TechCrunch",
-      "category": "Teknologi",
-      "image": null
-    },
-    {
-      "id": "the-verge-638de0d76194",
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
-      "publishedAt": "2026-12-17T22:00:03.000Z",
+      "id": "the-verge-667e456de529",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+      "publishedAt": "2026-12-18T19:01:12.000Z",
       "source": "The Verge",
       "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
-      "id": "the-hacker-news-af1fcb95c075",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-      "publishedAt": "2026-12-17T19:48:21.000Z",
+      "id": "the-hacker-news-0841f86686a7",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "publishedAt": "2026-12-18T17:45:31.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg"
     },
     {
-      "id": "the-hacker-news-1a4b4bb3f56f",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
-      "publishedAt": "2026-12-17T18:55:47.000Z",
+      "id": "the-hacker-news-6842dc17ec39",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "publishedAt": "2026-12-18T17:44:35.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg"
     },
     {
-      "id": "soyacincau-98c6a69ced85",
-      "title": "This 240kW EV charger in Melaka has delivered over 1 million kWh without a single module or cable replacement",
-      "url": "https://soyacincau.com/2026/12/17/dc-handal-autel-ev-charger-1-mil-kwh-energy-dispensed-two-years-encore-melaka/",
-      "summary": "How well can EV chargers hold up in our hot Malaysian climate? Can they withstand back-to-back heavy usage on a daily basis? Well, DC Handal has just shared an interesting milestone with its first EV charger to dispense over 1,000,000kWh of energy. That’s 1GWh from a single DC charger in just slightly over two years. […]",
-      "publishedAt": "2026-12-17T15:28:12.000Z",
+      "id": "amanz-6fa11c6b6564",
+      "title": "MKN Menaikkan Tahap Ancaman Siber Negara Daripada Sederhana Ke Waspada",
+      "url": "https://cms.amanz.my/2026592708/#utm_source=rss&utm_medium=rss&utm_campaign=mkn-menaikkan-tahap-ancaman-siber-negara-daripada-sederhana-ke-waspada",
+      "summary": "Majlis Keselamatan Negara kini menaikkan Tahap Ancaman Keselamatan Siber Negara, daripada tahap Sederhana sebelum ini, kini kepada tahap Waspada. Perubahan tahap ini akan berkuat-kuasa 24 Disember 2026. Sebelum ini, tahap ancaman telah dinaikkan kepada Sederhana pada awal November lepas. Situasi keselamatan siber negara kekal terkawal buat masa ini, dan perubahan ini adalah langkah berjaga-jaga dalam […]",
+      "publishedAt": "2026-12-18T13:53:05.000Z",
+      "source": "Amanz",
+      "category": "Keselamatan Siber",
+      "image": "https://cms.amanz.my/wp-content/uploads/2024/08/Godam-Tak-Selamat-805x460.jpg"
+    },
+    {
+      "id": "soyacincau-2c42aa7de540",
+      "title": "Proton i-HEV Explained: What Makes Proton’s New Hybrid Powertrain Different?",
+      "url": "https://soyacincau.com/2026/12/18/proton-new-hybrid-ihev-explained/",
+      "summary": "This post is brought to you by PROTON. Self-charging hybrids are already a familiar sight on Malaysian roads, offering a practical middle ground for drivers who want lower fuel consumption without changing their usual petrol-station routine. Now, Proton is entering the space with its own dedicated hybrid powertrain, Proton i-HEV, engineered around an electric-first P1 […]",
+      "publishedAt": "2026-12-18T13:30:53.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261217-dc-handal-autel-encore-melaka-charger-01-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261218-Proton-i-HEV-advertorial-hero-150x150.jpg"
     },
     {
-      "id": "the-hacker-news-c833047ec987",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
-      "publishedAt": "2026-12-17T14:55:00.000Z",
+      "id": "soyacincau-1a8edc4b1531",
+      "title": "JomCharge offers free 1-month Platinum membership for all EVs: Limited to 2,026 owners",
+      "url": "https://soyacincau.com/2026/12/18/jomcharge-free-1-month-platinum-all-ev-brands/",
+      "summary": "JomCharge is now offering 1 month of free access to its Platinum membership for all EV owners, regardless of their vehicle’s brand. Prior to this, the Charge Point Operator (CPO) had only offered complimentary Platinum memberships to owners of selected EV brands, namely BYD, Leapmotor, Proton e.MAS, and Zeekr. Launched back in May, the JomCharge […]",
+      "publishedAt": "2026-12-18T12:11:11.000Z",
+      "source": "SoyaCincau",
+      "category": "Teknologi",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261218-jomcharge-platinum-free-150x150.jpg"
+    },
+    {
+      "id": "the-hacker-news-cc0805a8f1cf",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+      "publishedAt": "2026-12-18T12:02:23.000Z",
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg"
     },
     {
-      "id": "the-hacker-news-63680ff5e096",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
-      "publishedAt": "2026-12-17T14:49:19.000Z",
+      "id": "the-hacker-news-f2b31041d236",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+      "publishedAt": "2026-12-18T11:37:38.000Z",
       "source": "The Hacker News",
-      "category": "Teknologi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
+      "category": "Keselamatan Siber",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
     },
     {
-      "id": "soyacincau-d20d3040ce4b",
-      "title": "TNB Electron offers 15% off EV charging at 56 locations until 1 January 2027",
-      "url": "https://soyacincau.com/2026/12/17/tnb-electron-year-end-sale-15-pct-discount-ev-charging/",
-      "summary": "Planning a road trip with your EV during the year-end holidays? TNB Electron has announced its Year End Sale which offers a 15% discount on EV charging at selected locations throughout Peninsular Malaysia. The discounted EV charging promo runs from 18 December 2026 until 1 January 2027. With the 15% discount, TNB Electron locations that […]",
-      "publishedAt": "2026-12-17T12:45:50.000Z",
+      "id": "soyacincau-1868c3243116",
+      "title": "Why refusing TNG eWallet payments won’t help merchants avoid MDR",
+      "url": "https://soyacincau.com/2026/12/18/why-refusing-tng-ewallet-payments-wont-help-merchants-avoid-mdr/",
+      "summary": "Following the announcement that TNG Digital will start charging a 0.5% Merchant Discount Rate (MDR) from 1st January 2027, there seems to be some confusion among merchants about how the fee actually works. You’ve probably seen a viral notice informing customers that a merchant will no longer accept TNG eWallet payments starting January 2027. But […]",
+      "publishedAt": "2026-12-18T10:39:38.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261217-tnb-electron-batu-kawan-ev-charger-emas-5-qve-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261218-duitnow-QR-tng-boost-mae-150x150.jpg"
     },
     {
-      "id": "soyacincau-f165ede3f014",
-      "title": "Petronas Bandar Ainsdale now has four EV charging points, up to 120kW",
-      "url": "https://soyacincau.com/2026/12/17/petronas-bandar-ainsdale-ev-dc-charger-120kw/",
-      "summary": "If you need to charge your EV around Bandar Ainsdale in Negeri Sembilan, there’s now a new DC charging location with a total of four bays. Located at Petronas Bandar Ainsdale, these are the first Gentari-labeled EV chargers that come with parking barriers to mitigate hoggers. This is an ideal charging stop as there are […]",
-      "publishedAt": "2026-12-17T12:19:03.000Z",
+      "id": "amanz-feb4a0793aec",
+      "title": "Merungkai Misteri Di Sebalik Platform AI NVIDIA RTX Spark",
+      "url": "https://cms.amanz.my/2026591599/#utm_source=rss&utm_medium=rss&utm_campaign=merungkai-misteri-di-sebalik-platform-ai-nvidia-rtx-spark",
+      "summary": "NVIDIA telah melancarkan siri cip pemprosesan AI NVIDIA RTX Spark mereka sewaktu acara Computex Taipei pada tahun ini, setelah sekian lama diacah sebagai sebuah projek khas yang dibangunkan bersama MediaTek untuk memperkenalkan platform pembangunan dan penggunaan teknologi AI kepada orang ramai. Setelah ditunda untuk lebih dari setahun dan pelbagai tirisan maklumat sebagai cip “NVIDIA N1X”, […]",
+      "publishedAt": "2026-12-18T09:04:37.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/20261202_141158.jpg"
+    },
+    {
+      "id": "amanz-4db3f1950367",
+      "title": "Boost Mengecualikan Caj Lewat Bayar Untuk Boost PayFlex Sehingga Boost Wallet Kembali Boleh Digunakan Semula",
+      "url": "https://cms.amanz.my/2026592691/#utm_source=rss&utm_medium=rss&utm_campaign=boost-mengecualikan-caj-lewat-bayar-untuk-boost-payflex-sehingga-boost-wallet-kembali-boleh-digunakan-semula",
+      "summary": "Boost kini memberi kemaskini baru, menyatakan mereka akan mengecualikan caj lewat bayaran untuk pembayaran Boost PayFlex dalam tempoh ketidakboleh akses aplikasi Boost Wallet. Buat masa ini, pihak Boost masih tidak memberikan garis masa berkenaan bilakah Boost Wallet akan kembali beroperasi seperti sedia kala. Sebelum ini, sejak beberapa hari yang lepas, Boost mengatakan mereka sedang mengimplementasi […]",
+      "publishedAt": "2026-12-18T08:58:43.000Z",
+      "source": "Amanz",
+      "category": "Teknologi",
+      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Boost-Wallet.jpg"
+    },
+    {
+      "id": "soyacincau-cf9e1f4f2445",
+      "title": "DC Handal deploys 12 EV charge points at Mid Valley Southkey Johor Bahru",
+      "url": "https://soyacincau.com/2026/12/18/dc-handal-ev-dc-ac-charger-mid-valley-southkey-jb/",
+      "summary": "Mid Valley Southkey is becoming a major EV charging hub in Johor Bahru with the latest deployment by DC Handal. The charge point operator has installed a total of 12 EV charge points consisting of three DC chargers and 6 individual 22kW AC charge points across three levels. With these new chargers, there are now […]",
+      "publishedAt": "2026-12-18T06:42:41.000Z",
       "source": "SoyaCincau",
       "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261217-gentari-petronas-bandar-ainsdale-ev-charger-02-150x150.jpg"
-    },
-    {
-      "id": "amanz-e1c1de2b9222",
-      "title": "BYD Sealion 8 Dilancarkan Di Malaysia – Harga Bermula RM238,800",
-      "url": "https://cms.amanz.my/2026592571/#utm_source=rss&utm_medium=rss&utm_campaign=byd-sealion-8-dilancarkan-di-malaysia-harga-bermula-rm238800",
-      "summary": "BYD secara rasmi memperkenalkan SUV elektrik terbaharunya Sealion 8 di pasaran Malaysia. Model tujuh tempat duduk itu dilengkapi teknologi pengecasan pantas BYD Flash Charging, sekali gus menjadikan Malaysia pasaran pertama di luar China yang menerima model berkenaan. BYD Sealion 8 ditawarkan dalam dua pilihan model iaitu Premium dengan pacuan roda belakang (RWD) dan Performance dengan […]",
-      "publishedAt": "2026-12-17T10:25:23.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/BYD-Sealion-8-1.jpeg"
-    },
-    {
-      "id": "amanz-bf45b91eb04e",
-      "title": "Standard Chartered Malaysia Gantung Sementara Perkhidmatan Perbankan Atas-Talian Dan Aplikasi SC Mobile – Sedang Tambah-Baik Sekuriti",
-      "url": "https://cms.amanz.my/2026592567/#utm_source=rss&utm_medium=rss&utm_campaign=standard-chartered-malaysia-gantung-sementara-perkhidmatan-perbankan-atas-talian-dan-aplikasi-sc-mobile-sedang-tambah-baik-sekuriti",
-      "summary": "Selain Boost Wallet, kini Standard Chartered turut menggantung perkhidmatan perbankan atas-talian dan juga aplikasi SC Mobile mereka. Pihak Standard Chartered mengatakan mereka mengambil langkah berjaga dalam menambah-baik sekuriti perkhidmtan perbankan mereka. Ia dikatakan pasukan mereka sedang berusaha dalam mengembalikan akses seperti sedia kala secepat mungkin. Tiada garis masa diberikan buat masa ini. Pihak Sta…",
-      "publishedAt": "2026-12-17T10:08:06.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/Standard-Chartered.jpg"
-    },
-    {
-      "id": "amanz-29d7339ecd38",
-      "title": "Windows 11 Kelak Tidak Lagi Boleh Dihidupkan Pada Komputer Yang Masih Menggunakan BIOS Lama",
-      "url": "https://cms.amanz.my/2026592551/#utm_source=rss&utm_medium=rss&utm_campaign=windows-11-kelak-tidak-lagi-boleh-dihidupkan-pada-komputer-yang-masih-menggunakan-bios-lama",
-      "summary": "Kemaskini sistem operasi Microsoft Windows 11 secara lazimnya tampil bukan sahaja dengan ciri-ciri baru dan penambahbaikan prestasi, tetapi kadang-kala juga membuang sokongan untuk teknologi-teknologi lama yang sudah lagi tidak boleh digunapakai. Microsoft baru-baru ini telah mengesahkan bahawa pada tahun hadapan, sistem operasi Windows 11 tidak lagi akan boleh digunakan pada komputer-komputer yang masih lagi menggu…",
-      "publishedAt": "2026-12-17T09:47:37.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/07/Microsoft-Surface-Pro-Laptop-Snapdragon-New.jpg"
-    },
-    {
-      "id": "amanz-0d2dd7409349",
-      "title": "chargEV Dan DC Handal Perkenalkan One EV Pass – Tawar Kadar Pengecasan Tetap 99 Sen/kWh",
-      "url": "https://cms.amanz.my/2026592553/#utm_source=rss&utm_medium=rss&utm_campaign=chargev-dan-dc-handal-perkenalkan-one-ev-pass-tawar-kadar-pengecasan-tetap-99-sen-kwh",
-      "summary": "Berita baik buat pemilik kenderaan elektrik (EV) yang kerap menggunakan stesen pengecasan awam. ChargEV dan DC Handal kini bekerjasama bagi memperkenalkan pelan keahlian baharu yang dikenali sebagai One EV Pass. Menerusi pelan keahlian berbayar itu, pengguna boleh menikmati kadar pengecasan tetap RM0.99 bagi setiap kilowatt-jam (kWh) di stesen pengecasan ChargEV dan DC Handal di seluruh […]",
-      "publishedAt": "2026-12-17T09:39:52.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2026/12/One-EV-Pass-1.jpeg"
-    },
-    {
-      "id": "soyacincau-b8d341ca0597",
-      "title": "Acer Predator Atlas 8 arrives in Malaysia with Intel Arc G3 Extreme, priced at RM7,999",
-      "url": "https://soyacincau.com/2026/12/17/acer-predator-atlas-8-malaysia-launch-price-specs/",
-      "summary": "First unveiled during Computex 2026 in June, Acer has officially launched the Predator Atlas 8 in Malaysia. This is the first Windows-powered gaming handheld under its Predator brand and it runs on Intel’s Arc G3 Extreme processor. If you’re looking at getting one, be prepared to fork out close to RM8,000. Predator Atlas 8 Malaysia […]",
-      "publishedAt": "2026-12-17T09:36:10.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261217-acer-predator-atlas-8-malaysia-02-150x150.jpg"
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261218-dc-handal-midvalley-southkey-01-levelP2-150x150.jpg"
     }
   ]
 }
