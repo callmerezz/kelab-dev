@@ -2,94 +2,114 @@
   "schemaVersion": 1,
   "articles": [
     {
-      "id": "techcrunch-65fe5a468b57",
-      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "summary": "NYC passed a separate ban on December 12.",
-      "publishedAt": "2026-12-19T21:26:42.000Z",
+      "id": "techcrunch-1502e7ab6d69",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "techcrunch-eea2e5520836",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "id": "techcrunch-3c8ab643b440",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "publishedAt": "2026-12-20T21:48:42.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "techcrunch-dee0a60b2519",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "id": "techcrunch-4792c1bb8f4a",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "publishedAt": "2026-12-20T21:05:06.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "techcrunch-2b6c27542470",
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "id": "techcrunch-5be485cc004f",
+      "title": "The underrated pleasures of an internet radio",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "publishedAt": "2026-12-20T18:34:00.000Z",
       "source": "TechCrunch",
       "category": "Teknologi",
       "image": null
     },
     {
-      "id": "the-verge-a653e8f5d852",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
-      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "id": "the-verge-b8bb9b15845e",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+      "publishedAt": "2026-12-20T18:00:00.000Z",
       "source": "The Verge",
       "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-4e6206119ca8",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
+      "publishedAt": "2026-12-20T14:00:00.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-f10cdb5d9781",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
+      "publishedAt": "2026-12-20T13:00:00.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "the-verge-8eb530568dbe",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "source": "The Verge",
+      "category": "Teknologi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
+    },
+    {
+      "id": "soyacincau-da26449be48d",
+      "title": "Malaysia faces growing cyber threats. Cyber defence alone is not enough",
+      "url": "https://soyacincau.com/2026/12/20/malaysia-faces-growing-cyber-threats-cyber-defence-alone-is-not-enough/",
+      "summary": "The cyberattacks are no longer a warning. Malaysia must answer them with a national strategy built on two pillars: resilience at home and diplomacy abroad. The warning has become reality On 3 November, Prime Minister Datuk Seri Anwar Ibrahim told Parliament that Malaysia was a potential target of cyber and hybrid threats. Six weeks later, […]",
+      "publishedAt": "2026-12-20T04:57:41.000Z",
+      "source": "SoyaCincau",
+      "category": "Keselamatan Siber",
+      "image": "https://soyacincau.com/wp-content/uploads/2026/12/IMG_1039-150x150.jpeg"
+    },
+    {
+      "id": "amanz-1a2c2caabca3",
+      "title": "Seperti Boost Wallet, Aplikasi ATLAS Turut Menggantung Perkhidmatan Buat Sementara Waktu",
+      "url": "https://cms.amanz.my/2026592723/#utm_source=rss&utm_medium=rss&utm_campaign=seperti-boost-wallet-aplikasi-atlas-turut-menggantung-perkhidmatan-buat-sementara-waktu",
+      "summary": "Baru-baru ini kita sedia melihat Boost Wallet mengantung perkhidmatan buat sementara waktu, membuatkan ia tidak lagi boleh diakses. Boost mengatakan langkah berkenaan adalah dalam usaha untuk menambah-baik sekuriti dan keselamatan pada aplikasi mereka. Kini, ATLAS by Bank Muamalat turut melakukan perkara, menggantung perkhidmatan membuatkan para pengguna ATLAS tidak boleh mengakses perkhidmatan berkenaan buat sement…",
+      "publishedAt": "2026-12-20T02:01:30.000Z",
+      "source": "Amanz",
+      "category": "Keselamatan Siber",
+      "image": "https://cms.amanz.my/wp-content/uploads/2025/06/ATLAS-1-805x454.jpg"
     },
     {
       "id": "amanz-6b7f859401ac",
-      "title": "Bank Muamalat Kini Mengehadkan Operasi Perbankan Atas-Talian Antara 6 Pagi Hingga 11:59 Malam",
+      "title": "Bank Muamalat Kini Mengehadkan Operasi Perbankan Atas-Talian Antara 6 Pagi Hingga 11:59 Malam – Buat Sementara Waktu",
       "url": "https://cms.amanz.my/2026592719/#utm_source=rss&utm_medium=rss&utm_campaign=bank-muamalat-turut-kini-mengehadkan-operasi-perbankan-atas-talian-antara-6-pagi-hingga-1159-malam",
-      "summary": "Selain Boost Bank, kini Bank Muamalat turut mengambil langkah dalam mengehadkan waktu operasi perbankan atas-talian mereka, dalam lebih memastikan keselamatan dan sekuriti penawaran perkhidmatan mereka. Berkuat-kuasa serta-merta, waktu operasi untuk Portal i-Muamalat dan juga aplikasi mudah-alih i-Muamalat kini dihadkan operasi antara 6 pagi hingga 11:59 malam. Waktu operasi ini berkuat kuasa serta-merta sehingga di…",
+      "summary": "Selain Boost Bank, kini Bank Muamalat turut mengambil langkah dalam mengehadkan waktu operasi perbankan atas-talian mereka, dalam lebih memastikan keselamatan dan sekuriti penawaran perkhidmatan mereka. Berkuat-kuasa serta-merta, waktu operasi untuk Portal i-Muamalat dan juga aplikasi mudah-alih i-Muamalat kini dihadkan operasi antara 6 pagi hingga 11:59 malam. Waktu operasi ini berkuat kuasa serta-merta buat sement…",
       "publishedAt": "2026-12-19T15:24:13.000Z",
       "source": "Amanz",
       "category": "Keselamatan Siber",
       "image": "https://cms.amanz.my/wp-content/uploads/2020/11/000_Hkg10187711-1-805x535.jpg"
-    },
-    {
-      "id": "the-verge-6646cf908f01",
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-a077186f78fc",
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
-    },
-    {
-      "id": "the-verge-b17f2fbfd07a",
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-      "publishedAt": "2026-12-19T14:00:00.000Z",
-      "source": "The Verge",
-      "category": "Teknologi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100"
     },
     {
       "id": "amanz-c98ac22259cd",
@@ -172,16 +192,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg"
     },
     {
-      "id": "amanz-e9093ad5b189",
-      "title": "Bank Islam : Perkhidmatan BIMB Web Dan BIMB Mobile TIdak Boleh Diakses Buat Sementara Waktu",
-      "url": "https://cms.amanz.my/2026592710/#utm_source=rss&utm_medium=rss&utm_campaign=bank-islam-perkhidmatan-bimb-web-dan-bimb-mobile-tidak-boleh-diakses-buat-sementara-waktu",
-      "summary": "Bank Islam kin menjadi perkhidmatan kewangan terbaru yang turut menghadapi gangguan pada perkhidmatan, membuatkan perkhidmatan BIMB Web dan BIMB Mobile tidak boleh diakses buat sementara waktu. Pihak Bank Islam menyatakan mereka sedang giat dalam membaik-pulih perkhidmatan kembali beroperasi secepat mungkin. Ia turut ditekankan yang mana wang simpanan dan juga maklumat peribadi pelanggan kekal selamat dan […]",
-      "publishedAt": "2026-12-19T01:01:42.000Z",
-      "source": "Amanz",
-      "category": "Teknologi",
-      "image": "https://cms.amanz.my/wp-content/uploads/2023/11/BankIslam-805x453.jpeg"
-    },
-    {
       "id": "the-hacker-news-0841f86686a7",
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
@@ -190,16 +200,6 @@
       "source": "The Hacker News",
       "category": "Keselamatan Siber",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg"
-    },
-    {
-      "id": "soyacincau-2c42aa7de540",
-      "title": "Proton i-HEV Explained: What Makes Proton’s New Hybrid Powertrain Different?",
-      "url": "https://soyacincau.com/2026/12/18/proton-new-hybrid-ihev-explained/",
-      "summary": "This post is brought to you by PROTON. Self-charging hybrids are already a familiar sight on Malaysian roads, offering a practical middle ground for drivers who want lower fuel consumption without changing their usual petrol-station routine. Now, Proton is entering the space with its own dedicated hybrid powertrain, Proton i-HEV, engineered around an electric-first P1 […]",
-      "publishedAt": "2026-12-18T13:30:53.000Z",
-      "source": "SoyaCincau",
-      "category": "Teknologi",
-      "image": "https://soyacincau.com/wp-content/uploads/2026/12/261218-Proton-i-HEV-advertorial-hero-150x150.jpg"
     }
   ]
 }
